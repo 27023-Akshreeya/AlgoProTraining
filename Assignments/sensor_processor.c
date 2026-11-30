@@ -52,7 +52,7 @@ void signal_handler(int signum) {
     printf("Signal received: %d\n", signum);
 }
 
-void * watchdog_thread(void *arg){
+void * watchdog_thread(void*){
     while(1){
         pthread_mutex_lock(&watchdog_mutex);
         while(!ready && running){
