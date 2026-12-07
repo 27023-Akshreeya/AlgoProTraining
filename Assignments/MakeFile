@@ -1,0 +1,23 @@
+CC = gcc
+CFLAGS = -Wall -Wextra -g
+TARGET = uds
+OBJS = uart_driver_sim.o
+
+INSTALL_DIR = $(USERPROFILE)\bin
+
+all: $(TARGET)
+
+$(TARGET): $(OBJS)
+	$(CC) $(CFLAGS) -o $(TARGET) $(OBJS)
+
+uart_driver_sim.o: uart_driver_sim.c
+	$(CC) $(CFLAGS) -c uart_driver_sim.c
+
+.PHONY: install
+install: $(TARGET)
+	if not exist "$(INSTALL_DIR)" mkdir "$(INSTALL_DIR)"
+	copy /Y $(TARGET).exe "$(INSTALL_DIR)\$(TARGET).exe"
+
+.PHONY: clean
+clean:
+	del /f *.o $(TARGET).exe
