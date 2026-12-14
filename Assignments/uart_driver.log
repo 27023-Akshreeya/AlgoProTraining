@@ -1,0 +1,58 @@
+[19:33:09] INFO | UART simulator starting
+[19:33:09] INFO | Configured baud rate: 115200
+[19:33:09] INFO | Simulated chip ID: 0x1234ABCD
+[19:33:09] INFO | [UART] UART_UNINIT -> UART_IDLE | UART Initialized
+[19:33:09] INFO | [UART] UART_IDLE -> UART_TX | Starting transmission
+[19:33:09] INFO | [UART] UART_TX -> UART_IDLE | Transmission completed
+[19:33:09] INFO | [UART] UART_IDLE -> UART_RX | Starting reception
+[19:33:09] INFO | [UART] UART_RX -> UART_IDLE | Reception completed
+[19:33:09] INFO | [UART] UART_IDLE -> UART_UNINIT | Driver deinitialized
+[19:33:11] INFO | UART simulator stopped
+[20:00:12] INFO | UART simulator starting
+[20:00:12] INFO | Configured baud rate: 115200
+[20:00:12] INFO | Simulated chip ID: 0x1234ABCD
+[20:00:12] INFO | [UART] UART_UNINIT -> UART_IDLE | UART Initialized
+[20:00:12] INFO | [UART] UART_IDLE -> UART_UNINIT | Driver deinitialized
+[20:00:12] INFO | Transmission completed: 0 bytes sent
+[20:00:12] INFO | UART shutdown
+[20:00:14] INFO | UART simulator stopped
+[20:00:41] INFO | UART simulator starting
+[20:00:41] INFO | Configured baud rate: 115200
+[20:00:41] INFO | Simulated chip ID: 0x1234ABCD
+[20:00:41] INFO | [UART] UART_UNINIT -> UART_IDLE | UART Initialized
+[20:00:41] INFO | [UART] UART_IDLE -> UART_UNINIT | Driver deinitialized
+[20:00:41] INFO | Transmission completed: 0 bytes sent
+[20:00:41] INFO | UART shutdown
+[20:00:43] INFO | UART simulator stopped
+[20:00:55] INFO | UART simulator starting
+[20:00:55] INFO | Configured baud rate: 115200
+[20:00:55] INFO | Simulated chip ID: 0x1234ABCD
+[20:00:55] INFO | [UART] UART_UNINIT -> UART_IDLE | UART Initialized
+[20:00:55] INFO | [UART] UART_IDLE -> UART_UNINIT | Driver deinitialized
+[20:00:55] INFO | Transmission completed: 0 bytes sent
+[20:00:55] INFO | UART shutdown
+[20:00:57] INFO | UART simulator stopped
+[20:01:10] INFO | UART simulator starting
+[20:01:10] INFO | Configured baud rate: 9600
+[20:01:10] INFO | Simulated chip ID: 0x1234ABCD
+[20:01:10] INFO | [UART] UART_UNINIT -> UART_IDLE | UART Initialized
+[20:01:10] INFO | [UART] UART_IDLE -> UART_UNINIT | Driver deinitialized
+[20:01:10] INFO | Transmission completed: 0 bytes sent
+[20:01:10] INFO | UART shutdown
+[20:01:12] INFO | UART simulator stopped
+[20:15:02] INFO | UART simulator starting
+[20:15:02] INFO | Configured baud rate: 115200
+[20:15:02] INFO | Simulated chip ID: 0x1234ABCD
+[20:15:02] INFO | [UART] UART_UNINIT -> UART_IDLE | UART Initialized
+[20:15:02] INFO | [UART] UART_IDLE -> UART_TX | Starting transmission
+[20:15:02] INFO | [UART] UART_TX -> UART_IDLE | Transmission completed
+[20:15:02] INFO | Transmission completed: 2 bytes
+[20:15:02] INFO | [UART] UART_IDLE -> UART_RX | Starting reception
+[20:15:02] INFO | [UART] UART_RX -> UART_IDLE | Reception completed
+[20:15:02] INFO | Reception completed: 2 bytes
+[20:15:02] INFO | [UART] UART_IDLE -> UART_UNINIT | Driver deinitialized
+[20:15:02] INFO | Transmission completed: 0 bytes sent
+[20:15:02] INFO | Transmission completed: 2 bytes sent
+[20:15:02] INFO | Reception completed: 2 bytes received
+[20:15:02] INFO | UART shutdown
+[20:15:02] INFO | UART simulator stopped
