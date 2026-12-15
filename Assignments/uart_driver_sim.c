@@ -26,7 +26,6 @@
 
 static FILE *log_file = NULL;
 static pthread_mutex_t log_mutex = PTHREAD_MUTEX_INITIALIZER;
-static char active_log_path[LOG_PATH_SIZE];
 static char base_log_path[LOG_PATH_SIZE];
 static uint32_t log_rotation_index = 1U;
 static uint8_t running = 1U;
@@ -37,6 +36,7 @@ static char *log_file_path = "uart_driver.log";
 static void *chip_id_mapping = NULL;
 static const volatile uint32_t *chip_id = NULL;
 uint32_t test_variable = 1234U;
+
 typedef struct
 {
     volatile uint32_t CR1;
@@ -90,7 +90,8 @@ static const uart_ops uart_driver = {
     .init = uart_init,
     .send = uart_send,
     .recv = uart_recv,
-    .deinit = uart_deinit};
+    .deinit = uart_deinit
+};
 
 typedef enum
 {
@@ -101,6 +102,62 @@ typedef enum
     UART_ERROR
 } UartState;
 static UartState uart_state = UART_UNINIT;
+
+static int chip_id_init(void)
+{
+    char temp_path[] = "/tmp/chip_id_XXXXXX";
+    int fd;
+    size_t allocate_size = 64U;
+    uint32_t simulated_id = SIMULATED_CHIP_ID;
+    ssize_t bytes_written;
+    fd = mkstemp(temp_path);
+    if (fd == -1)
+    {
+        logger_write("ERROR", "E-12: Temporary file creation failed: %s", strerror(errno));
+        return -1;
+    }
+
+    if (ftruncate(fd, (off_t)allocate_size) == -1)
+    {
+        logger_write("ERROR", "E-12: Temporary file sizing failed: %s", strerror(errno));
+        close(fd);
+        unlink(temp_path);
+        return -1;
+    }
+    bytes_written = write(fd, &simulated_id, sizeof(simulated_id));
+    if (bytes_written != (ssize_t)sizeof(simulated_id))
+    {
+        logger_write("ERROR", "E-12: Chip ID write failed: %s", strerror(errno));
+        close(fd);
+        unlink(temp_path);
+        return -1;
+    }
+
+    chip_id_mapping = mmap(NULL, allocate_size, PROT_READ, MAP_SHARED, fd, 0);
+    if (chip_id_mapping == MAP_FAILED)
+    {
+        chip_id_mapping = NULL;
+        logger_write("ERROR", "E-12: Chip ID mapping failed: %s", strerror(errno));
+        close(fd);
+        unlink(temp_path);
+        return -1;
+    }
+    chip_id = (const volatile uint32_t *)chip_id_mapping;
+    close(fd);
+    unlink(temp_path);
+    logger_write("INFO", "Simulated chip ID: 0x%08" PRIX32, *chip_id);
+    return 0;
+}
+
+static void chip_id_cleanup(void)
+{
+    if (chip_id_mapping != NULL)
+    {
+        munmap(chip_id_mapping, 64U);
+        chip_id_mapping = NULL;
+        chip_id = NULL;
+    }
+}
 
 static int queue_push(event_t event, uint32_t data)
 {
@@ -154,146 +211,6 @@ static uint32_t queue_size(void)
     current_count = count;
     pthread_mutex_unlock(&queue_mutex);
     return current_count;
-}
-
-static int logger_rotate(void)
-{
-    char rotated_path[LOG_PATH_SIZE];
-    const char *slash;
-    const char *dot;
-    int written;
-
-    slash = strrchr(base_log_path, '/');
-    dot = strrchr(base_log_path, '.');
-
-    if (dot != NULL && slash != NULL && dot < slash)
-    {
-        dot = NULL;
-    }
-
-    if (dot != NULL)
-    {
-        size_t base_length = (size_t)(dot - base_log_path);
-        written = snprintf(rotated_path, sizeof(rotated_path), "%.*s_%" PRIu32 "%s", (int)base_length, base_log_path, log_rotation_index, dot);
-    }
-    else
-    {
-        written = snprintf(rotated_path, sizeof(rotated_path), "%s_%" PRIu32, base_log_path, log_rotation_index);
-    }
-    if (written < 0 || (size_t)written >= sizeof(rotated_path))
-    {
-        return -1;
-    }
-
-    if (log_file != NULL)
-    {
-        (void)fclose(log_file);
-        log_file = NULL;
-    }
-
-    log_file = fopen(rotated_path, "a");
-    if (log_file == NULL)
-    {
-        return -1;
-    }
-    log_rotation_index++;
-    return 0;
-}
-
-static void logger_write(const char *level, const char *format, ...)
-{
-    time_t current_time;
-    struct tm time_info;
-    char timestamp[16];
-    char message[LOG_MESSAGE_SIZE];
-    char output[LOG_MESSAGE_SIZE + 64U];
-    va_list args;
-
-    current_time = time(NULL);
-
-    if (localtime_r(&current_time, &time_info) == NULL)
-    {
-        (void)snprintf(timestamp, sizeof(timestamp), "[00:00:00]");
-    }
-    else
-    {
-        (void)strftime(timestamp, sizeof(timestamp), "[%H:%M:%S]", &time_info);
-    }
-
-    va_start(args, format);
-    (void)vsnprintf(message, sizeof(message), format, args);
-    va_end(args);
-
-    (void)snprintf(output, sizeof(output), "%s %s | %s\n", timestamp, level, message);
-    pthread_mutex_lock(&log_mutex);
-    if (log_file != NULL)
-    {
-        if (fseek(log_file, 0L, SEEK_END) == 0)
-        {
-            long current_size = ftell(log_file);
-            if (current_size >= 0 && ((uint64_t)current_size + strlen(output)) > LOG_MAX_SIZE)
-            {
-                if (logger_rotate() != 0)
-                {
-                    (void)fprintf(stdout, "[ERROR] Log rotation failed: %s\n", strerror(errno));
-                }
-            }
-        }
-
-        if (log_file != NULL)
-        {
-            if (fputs(output, log_file) == EOF || fflush(log_file) != 0)
-            {
-                int saved_errno = errno;
-                (void)fclose(log_file);
-                log_file = NULL;
-                (void)fprintf(stdout, "[ERROR] Log write failed: %s\n", strerror(saved_errno));
-            }
-        }
-    }
-
-    if (verbose_logging_enabled != 0U || log_file == NULL)
-    {
-        (void)fputs(output, stdout);
-        (void)fflush(stdout);
-    }
-
-    pthread_mutex_unlock(&log_mutex);
-}
-
-static int logger_init(void)
-{
-    int written;
-
-    written = snprintf(base_log_path, sizeof(base_log_path), "%s", log_file_path);
-
-    if (written < 0 || (size_t)written >= sizeof(base_log_path))
-    {
-        (void)fprintf(stderr, "ERROR: Log file path is too long\n");
-        return -1;
-    }
-
-    (void)snprintf(active_log_path, sizeof(active_log_path), "%s", base_log_path);
-    pthread_mutex_lock(&log_mutex);
-    log_file = fopen(base_log_path, "a");
-    pthread_mutex_unlock(&log_mutex);
-    if (log_file == NULL)
-    {
-        logger_write("ERROR", "E-13: Unable to open log file '%s': %s. Falling back to stdout.", log_file_path, strerror(errno));
-        return -1;
-    }
-    return 0;
-}
-
-static void logger_close(void)
-{
-    pthread_mutex_lock(&log_mutex);
-    if (log_file != NULL)
-    {
-        (void)fclose(log_file);
-        log_file = NULL;
-    }
-    pthread_mutex_unlock(&log_mutex);
 }
 
 static void uart_reset(void)
@@ -415,7 +332,7 @@ static int32_t uart_send(const uint8_t *data, size_t length)
         return -1;
     }
 
-    pthread_mutex_unlock(&state_mutex);
+    pthread_mutex_lock(&state_mutex);
     for (size_t i = 0U; i < length; i++)
     {
         if ((uart_hw.SR & USR_TXREADY) == 0U)
@@ -429,7 +346,6 @@ static int32_t uart_send(const uint8_t *data, size_t length)
     (void)uart_try_transition(UART_TX, UART_IDLE, "Transmission completed");
     pthread_mutex_unlock(&uart_operation_mutex);
     (void)queue_push(EVT_TX_DONE, bytes_sent);
-
     return (int32_t)bytes_sent;
 }
 
@@ -462,6 +378,142 @@ static UartState uart_get_state(void)
     pthread_mutex_unlock(&state_mutex);
 
     return current_state;
+}
+
+static int logger_rotate(void)
+{
+    char rotated_path[LOG_PATH_SIZE];
+    const char *slash;
+    const char *dot;
+    int written;
+
+    slash = strrchr(base_log_path, '/');
+    dot = strrchr(base_log_path, '.');
+
+    if (dot != NULL && slash != NULL && dot < slash)
+    {
+        dot = NULL;
+    }
+
+    if (dot != NULL)
+    {
+        size_t base_length = (size_t)(dot - base_log_path);
+        written = snprintf(rotated_path, sizeof(rotated_path), "%.*s_%" PRIu32 "%s", (int)base_length, base_log_path, log_rotation_index, dot);
+    }
+    else
+    {
+        written = snprintf(rotated_path, sizeof(rotated_path), "%s_%" PRIu32, base_log_path, log_rotation_index);
+    }
+    if (written < 0 || (size_t)written >= sizeof(rotated_path))
+    {
+        return -1;
+    }
+
+    if (log_file != NULL)
+    {
+        (void)fclose(log_file);
+        log_file = NULL;
+    }
+
+    log_file = fopen(rotated_path, "a");
+    if (log_file == NULL)
+    {
+        return -1;
+    }
+    log_rotation_index++;
+    return 0;
+}
+
+static void logger_write(const char *level, const char *format, ...)
+{
+    time_t current_time;
+    struct tm time_info;
+    char timestamp[16];
+    char message[LOG_MESSAGE_SIZE];
+    char output[LOG_MESSAGE_SIZE + 64U];
+    va_list args;
+
+    current_time = time(NULL);
+
+    if (localtime_r(&current_time, &time_info) == NULL)
+    {
+        (void)snprintf(timestamp, sizeof(timestamp), "[00:00:00]");
+    }
+    else
+    {
+        (void)strftime(timestamp, sizeof(timestamp), "[%H:%M:%S]", &time_info);
+    }
+
+    va_start(args, format);
+    (void)vsnprintf(message, sizeof(message), format, args);
+    va_end(args);
+
+    (void)snprintf(output, sizeof(output), "%s %s | %s\n", timestamp, level, message);
+    pthread_mutex_lock(&log_mutex);
+    if (log_file != NULL)
+    {
+        if (fseek(log_file, 0L, SEEK_END) == 0)
+        {
+            long current_size = ftell(log_file);
+            if (current_size >= 0 && ((uint64_t)current_size + strlen(output)) > LOG_MAX_SIZE)
+            {
+                if (logger_rotate() != 0)
+                {
+                    (void)fprintf(stdout, "[ERROR] Log rotation failed: %s\n", strerror(errno));
+                }
+            }
+        }
+
+        if (log_file != NULL)
+        {
+            if (fputs(output, log_file) == EOF || fflush(log_file) != 0)
+            {
+                int saved_errno = errno;
+                (void)fclose(log_file);
+                log_file = NULL;
+                (void)fprintf(stdout, "[ERROR] Log write failed: %s\n", strerror(saved_errno));
+            }
+        }
+    }
+
+    if (verbose_logging_enabled != 0U || log_file == NULL)
+    {
+        (void)fputs(output, stdout);
+        (void)fflush(stdout);
+    }
+
+    pthread_mutex_unlock(&log_mutex);
+}
+
+static int logger_init(void)
+{
+    int written;
+    written = snprintf(base_log_path, sizeof(base_log_path), "%s", log_file_path);
+    if (written < 0 || (size_t)written >= sizeof(base_log_path))
+    {
+        (void)fprintf(stderr, "ERROR: Log file path is too long\n");
+        return -1;
+    }
+    pthread_mutex_lock(&log_mutex);
+    log_file = fopen(base_log_path, "a");
+    pthread_mutex_unlock(&log_mutex);
+    if (log_file == NULL)
+    {
+        logger_write("ERROR", "E-13: Unable to open log file '%s': %s. Falling back to stdout.", log_file_path, strerror(errno));
+        return -1;
+    }
+    return 0;
+}
+
+static void logger_close(void)
+{
+    pthread_mutex_lock(&log_mutex);
+    if (log_file != NULL)
+    {
+        (void)fclose(log_file);
+        log_file = NULL;
+    }
+    pthread_mutex_unlock(&log_mutex);
 }
 
 static uint8_t system_is_running(void)
@@ -500,7 +552,7 @@ static void *watchdog_thread(void *arg)
         }
         if (error_count > 1U)
         {
-            logger_write("WARN", "[WATCHDOG] UART error persists.Recovering\n");
+            logger_write("WARN", "[WATCHDOG] UART error persists.Recovering");
             uart_reset();
             error_count = 0U;
         }
@@ -555,7 +607,7 @@ static void *event_consumer(void *arg)
             break;
         case EVT_SHUTDOWN:
             logger_write("INFO", "UART shutdown");
-            break;
+            return NULL;
         default:
             logger_write("WARN", "Unknown event received");
             break;
@@ -591,62 +643,6 @@ static void stop_system(void)
     running = 0U;
     pthread_cond_broadcast(&queue_not_empty);
     pthread_mutex_unlock(&queue_mutex);
-}
-
-static int chip_id_init(void)
-{
-    char temp_path[] = "/tmp/chip_id_XXXXXX";
-    int fd;
-    size_t allocate_size = 64U;
-    uint32_t simulated_id = SIMULATED_CHIP_ID;
-    ssize_t bytes_written;
-    fd = mkstemp(temp_path);
-    if (fd == -1)
-    {
-        logger_write("ERROR", "E-12: Temporary file creation failed: %s", strerror(errno));
-        return -1;
-    }
-
-    if (ftruncate(fd, (off_t)allocate_size) == -1)
-    {
-        logger_write("ERROR", "E-12: Temporary file sizing failed: %s", strerror(errno));
-        close(fd);
-        unlink(temp_path);
-        return -1;
-    }
-    bytes_written = write(fd, &simulated_id, sizeof(simulated_id));
-    if (bytes_written != (ssize_t)sizeof(simulated_id))
-    {
-        logger_write("ERROR", "E-12: Chip ID write failed: %s", strerror(errno));
-        close(fd);
-        unlink(temp_path);
-        return -1;
-    }
-
-    chip_id_mapping = mmap(NULL, allocate_size, PROT_READ, MAP_SHARED, fd, 0);
-    if (chip_id_mapping == MAP_FAILED)
-    {
-        chip_id_mapping = NULL;
-        logger_write("ERROR", "E-12: Chip ID mapping failed: %s", strerror(errno));
-        close(fd);
-        unlink(temp_path);
-        return -1;
-    }
-    chip_id = (const volatile uint32_t *)chip_id_mapping;
-    close(fd);
-    unlink(temp_path);
-    logger_write("INFO", "Simulated chip ID: 0x%08" PRIX32, *chip_id);
-    return 0;
-}
-
-static void chip_id_cleanup(void)
-{
-    if (chip_id_mapping != NULL)
-    {
-        munmap(chip_id_mapping, 64U);
-        chip_id_mapping = NULL;
-        chip_id = NULL;
-    }
 }
 
 int main(int argc, char *argv[])
@@ -695,11 +691,11 @@ int main(int argc, char *argv[])
         }
         else
         {
-            fprintf(stderr, "Usage: ./uds [--baud value] "
-                            "[--log path] [--verbose]\n");
+            fprintf(stderr, "Usage: ./uds [--baud value] " "[--log path] [--verbose]\n");
             return 1;
         }
     }
+    
     (void)logger_init();
     logger_write("INFO", "UART simulator starting");
     logger_write("INFO", "Configured baud rate: %" PRIu32, baud_rate);
@@ -740,7 +736,6 @@ int main(int argc, char *argv[])
         logger_write("INFO","Transmission completed: %" PRId32 " bytes",bytes_sent);
         uart_hw.DR = 0x41U;
         int32_t bytes_received = uart_driver.recv(rx_data, sizeof(rx_data));
-
         logger_write("INFO","Reception completed: %" PRId32 " bytes",bytes_received);
         printf("[QUEUE] Pending events: %" PRIu32 "\n",queue_size());
     }
