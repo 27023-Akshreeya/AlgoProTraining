@@ -1,0 +1,1659 @@
+
+uart_driver_sim_O2:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+0000000000001000 <_init>:
+    1000:	f3 0f 1e fa          	endbr64
+    1004:	48 83 ec 08          	sub    $0x8,%rsp
+    1008:	48 8b 05 d9 3f 00 00 	mov    0x3fd9(%rip),%rax        # 4fe8 <__gmon_start__@Base>
+    100f:	48 85 c0             	test   %rax,%rax
+    1012:	74 02                	je     1016 <_init+0x16>
+    1014:	ff d0                	call   *%rax
+    1016:	48 83 c4 08          	add    $0x8,%rsp
+    101a:	c3                   	ret
+
+Disassembly of section .plt:
+
+0000000000001020 <.plt>:
+    1020:	ff 35 7a 3e 00 00    	push   0x3e7a(%rip)        # 4ea0 <_GLOBAL_OFFSET_TABLE_+0x8>
+    1026:	ff 25 7c 3e 00 00    	jmp    *0x3e7c(%rip)        # 4ea8 <_GLOBAL_OFFSET_TABLE_+0x10>
+    102c:	0f 1f 40 00          	nopl   0x0(%rax)
+    1030:	f3 0f 1e fa          	endbr64
+    1034:	68 00 00 00 00       	push   $0x0
+    1039:	e9 e2 ff ff ff       	jmp    1020 <_init+0x20>
+    103e:	66 90                	xchg   %ax,%ax
+    1040:	f3 0f 1e fa          	endbr64
+    1044:	68 01 00 00 00       	push   $0x1
+    1049:	e9 d2 ff ff ff       	jmp    1020 <_init+0x20>
+    104e:	66 90                	xchg   %ax,%ax
+    1050:	f3 0f 1e fa          	endbr64
+    1054:	68 02 00 00 00       	push   $0x2
+    1059:	e9 c2 ff ff ff       	jmp    1020 <_init+0x20>
+    105e:	66 90                	xchg   %ax,%ax
+    1060:	f3 0f 1e fa          	endbr64
+    1064:	68 03 00 00 00       	push   $0x3
+    1069:	e9 b2 ff ff ff       	jmp    1020 <_init+0x20>
+    106e:	66 90                	xchg   %ax,%ax
+    1070:	f3 0f 1e fa          	endbr64
+    1074:	68 04 00 00 00       	push   $0x4
+    1079:	e9 a2 ff ff ff       	jmp    1020 <_init+0x20>
+    107e:	66 90                	xchg   %ax,%ax
+    1080:	f3 0f 1e fa          	endbr64
+    1084:	68 05 00 00 00       	push   $0x5
+    1089:	e9 92 ff ff ff       	jmp    1020 <_init+0x20>
+    108e:	66 90                	xchg   %ax,%ax
+    1090:	f3 0f 1e fa          	endbr64
+    1094:	68 06 00 00 00       	push   $0x6
+    1099:	e9 82 ff ff ff       	jmp    1020 <_init+0x20>
+    109e:	66 90                	xchg   %ax,%ax
+    10a0:	f3 0f 1e fa          	endbr64
+    10a4:	68 07 00 00 00       	push   $0x7
+    10a9:	e9 72 ff ff ff       	jmp    1020 <_init+0x20>
+    10ae:	66 90                	xchg   %ax,%ax
+    10b0:	f3 0f 1e fa          	endbr64
+    10b4:	68 08 00 00 00       	push   $0x8
+    10b9:	e9 62 ff ff ff       	jmp    1020 <_init+0x20>
+    10be:	66 90                	xchg   %ax,%ax
+    10c0:	f3 0f 1e fa          	endbr64
+    10c4:	68 09 00 00 00       	push   $0x9
+    10c9:	e9 52 ff ff ff       	jmp    1020 <_init+0x20>
+    10ce:	66 90                	xchg   %ax,%ax
+    10d0:	f3 0f 1e fa          	endbr64
+    10d4:	68 0a 00 00 00       	push   $0xa
+    10d9:	e9 42 ff ff ff       	jmp    1020 <_init+0x20>
+    10de:	66 90                	xchg   %ax,%ax
+    10e0:	f3 0f 1e fa          	endbr64
+    10e4:	68 0b 00 00 00       	push   $0xb
+    10e9:	e9 32 ff ff ff       	jmp    1020 <_init+0x20>
+    10ee:	66 90                	xchg   %ax,%ax
+    10f0:	f3 0f 1e fa          	endbr64
+    10f4:	68 0c 00 00 00       	push   $0xc
+    10f9:	e9 22 ff ff ff       	jmp    1020 <_init+0x20>
+    10fe:	66 90                	xchg   %ax,%ax
+    1100:	f3 0f 1e fa          	endbr64
+    1104:	68 0d 00 00 00       	push   $0xd
+    1109:	e9 12 ff ff ff       	jmp    1020 <_init+0x20>
+    110e:	66 90                	xchg   %ax,%ax
+    1110:	f3 0f 1e fa          	endbr64
+    1114:	68 0e 00 00 00       	push   $0xe
+    1119:	e9 02 ff ff ff       	jmp    1020 <_init+0x20>
+    111e:	66 90                	xchg   %ax,%ax
+    1120:	f3 0f 1e fa          	endbr64
+    1124:	68 0f 00 00 00       	push   $0xf
+    1129:	e9 f2 fe ff ff       	jmp    1020 <_init+0x20>
+    112e:	66 90                	xchg   %ax,%ax
+    1130:	f3 0f 1e fa          	endbr64
+    1134:	68 10 00 00 00       	push   $0x10
+    1139:	e9 e2 fe ff ff       	jmp    1020 <_init+0x20>
+    113e:	66 90                	xchg   %ax,%ax
+    1140:	f3 0f 1e fa          	endbr64
+    1144:	68 11 00 00 00       	push   $0x11
+    1149:	e9 d2 fe ff ff       	jmp    1020 <_init+0x20>
+    114e:	66 90                	xchg   %ax,%ax
+    1150:	f3 0f 1e fa          	endbr64
+    1154:	68 12 00 00 00       	push   $0x12
+    1159:	e9 c2 fe ff ff       	jmp    1020 <_init+0x20>
+    115e:	66 90                	xchg   %ax,%ax
+    1160:	f3 0f 1e fa          	endbr64
+    1164:	68 13 00 00 00       	push   $0x13
+    1169:	e9 b2 fe ff ff       	jmp    1020 <_init+0x20>
+    116e:	66 90                	xchg   %ax,%ax
+    1170:	f3 0f 1e fa          	endbr64
+    1174:	68 14 00 00 00       	push   $0x14
+    1179:	e9 a2 fe ff ff       	jmp    1020 <_init+0x20>
+    117e:	66 90                	xchg   %ax,%ax
+    1180:	f3 0f 1e fa          	endbr64
+    1184:	68 15 00 00 00       	push   $0x15
+    1189:	e9 92 fe ff ff       	jmp    1020 <_init+0x20>
+    118e:	66 90                	xchg   %ax,%ax
+    1190:	f3 0f 1e fa          	endbr64
+    1194:	68 16 00 00 00       	push   $0x16
+    1199:	e9 82 fe ff ff       	jmp    1020 <_init+0x20>
+    119e:	66 90                	xchg   %ax,%ax
+    11a0:	f3 0f 1e fa          	endbr64
+    11a4:	68 17 00 00 00       	push   $0x17
+    11a9:	e9 72 fe ff ff       	jmp    1020 <_init+0x20>
+    11ae:	66 90                	xchg   %ax,%ax
+    11b0:	f3 0f 1e fa          	endbr64
+    11b4:	68 18 00 00 00       	push   $0x18
+    11b9:	e9 62 fe ff ff       	jmp    1020 <_init+0x20>
+    11be:	66 90                	xchg   %ax,%ax
+    11c0:	f3 0f 1e fa          	endbr64
+    11c4:	68 19 00 00 00       	push   $0x19
+    11c9:	e9 52 fe ff ff       	jmp    1020 <_init+0x20>
+    11ce:	66 90                	xchg   %ax,%ax
+    11d0:	f3 0f 1e fa          	endbr64
+    11d4:	68 1a 00 00 00       	push   $0x1a
+    11d9:	e9 42 fe ff ff       	jmp    1020 <_init+0x20>
+    11de:	66 90                	xchg   %ax,%ax
+    11e0:	f3 0f 1e fa          	endbr64
+    11e4:	68 1b 00 00 00       	push   $0x1b
+    11e9:	e9 32 fe ff ff       	jmp    1020 <_init+0x20>
+    11ee:	66 90                	xchg   %ax,%ax
+    11f0:	f3 0f 1e fa          	endbr64
+    11f4:	68 1c 00 00 00       	push   $0x1c
+    11f9:	e9 22 fe ff ff       	jmp    1020 <_init+0x20>
+    11fe:	66 90                	xchg   %ax,%ax
+    1200:	f3 0f 1e fa          	endbr64
+    1204:	68 1d 00 00 00       	push   $0x1d
+    1209:	e9 12 fe ff ff       	jmp    1020 <_init+0x20>
+    120e:	66 90                	xchg   %ax,%ax
+    1210:	f3 0f 1e fa          	endbr64
+    1214:	68 1e 00 00 00       	push   $0x1e
+    1219:	e9 02 fe ff ff       	jmp    1020 <_init+0x20>
+    121e:	66 90                	xchg   %ax,%ax
+    1220:	f3 0f 1e fa          	endbr64
+    1224:	68 1f 00 00 00       	push   $0x1f
+    1229:	e9 f2 fd ff ff       	jmp    1020 <_init+0x20>
+    122e:	66 90                	xchg   %ax,%ax
+    1230:	f3 0f 1e fa          	endbr64
+    1234:	68 20 00 00 00       	push   $0x20
+    1239:	e9 e2 fd ff ff       	jmp    1020 <_init+0x20>
+    123e:	66 90                	xchg   %ax,%ax
+    1240:	f3 0f 1e fa          	endbr64
+    1244:	68 21 00 00 00       	push   $0x21
+    1249:	e9 d2 fd ff ff       	jmp    1020 <_init+0x20>
+    124e:	66 90                	xchg   %ax,%ax
+    1250:	f3 0f 1e fa          	endbr64
+    1254:	68 22 00 00 00       	push   $0x22
+    1259:	e9 c2 fd ff ff       	jmp    1020 <_init+0x20>
+    125e:	66 90                	xchg   %ax,%ax
+    1260:	f3 0f 1e fa          	endbr64
+    1264:	68 23 00 00 00       	push   $0x23
+    1269:	e9 b2 fd ff ff       	jmp    1020 <_init+0x20>
+    126e:	66 90                	xchg   %ax,%ax
+    1270:	f3 0f 1e fa          	endbr64
+    1274:	68 24 00 00 00       	push   $0x24
+    1279:	e9 a2 fd ff ff       	jmp    1020 <_init+0x20>
+    127e:	66 90                	xchg   %ax,%ax
+
+Disassembly of section .plt.got:
+
+0000000000001280 <__cxa_finalize@plt>:
+    1280:	f3 0f 1e fa          	endbr64
+    1284:	ff 25 6e 3d 00 00    	jmp    *0x3d6e(%rip)        # 4ff8 <__cxa_finalize@GLIBC_2.2.5>
+    128a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+Disassembly of section .plt.sec:
+
+0000000000001290 <__snprintf_chk@plt>:
+    1290:	f3 0f 1e fa          	endbr64
+    1294:	ff 25 16 3c 00 00    	jmp    *0x3c16(%rip)        # 4eb0 <__snprintf_chk@GLIBC_2.3.4>
+    129a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000012a0 <__errno_location@plt>:
+    12a0:	f3 0f 1e fa          	endbr64
+    12a4:	ff 25 0e 3c 00 00    	jmp    *0x3c0e(%rip)        # 4eb8 <__errno_location@GLIBC_2.2.5>
+    12aa:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000012b0 <unlink@plt>:
+    12b0:	f3 0f 1e fa          	endbr64
+    12b4:	ff 25 06 3c 00 00    	jmp    *0x3c06(%rip)        # 4ec0 <unlink@GLIBC_2.2.5>
+    12ba:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000012c0 <localtime_r@plt>:
+    12c0:	f3 0f 1e fa          	endbr64
+    12c4:	ff 25 fe 3b 00 00    	jmp    *0x3bfe(%rip)        # 4ec8 <localtime_r@GLIBC_2.2.5>
+    12ca:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000012d0 <pthread_cond_broadcast@plt>:
+    12d0:	f3 0f 1e fa          	endbr64
+    12d4:	ff 25 f6 3b 00 00    	jmp    *0x3bf6(%rip)        # 4ed0 <pthread_cond_broadcast@GLIBC_2.3.2>
+    12da:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000012e0 <write@plt>:
+    12e0:	f3 0f 1e fa          	endbr64
+    12e4:	ff 25 ee 3b 00 00    	jmp    *0x3bee(%rip)        # 4ed8 <write@GLIBC_2.2.5>
+    12ea:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000012f0 <pthread_cond_wait@plt>:
+    12f0:	f3 0f 1e fa          	endbr64
+    12f4:	ff 25 e6 3b 00 00    	jmp    *0x3be6(%rip)        # 4ee0 <pthread_cond_wait@GLIBC_2.3.2>
+    12fa:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001300 <fclose@plt>:
+    1300:	f3 0f 1e fa          	endbr64
+    1304:	ff 25 de 3b 00 00    	jmp    *0x3bde(%rip)        # 4ee8 <fclose@GLIBC_2.2.5>
+    130a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001310 <strlen@plt>:
+    1310:	f3 0f 1e fa          	endbr64
+    1314:	ff 25 d6 3b 00 00    	jmp    *0x3bd6(%rip)        # 4ef0 <strlen@GLIBC_2.2.5>
+    131a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001320 <__stack_chk_fail@plt>:
+    1320:	f3 0f 1e fa          	endbr64
+    1324:	ff 25 ce 3b 00 00    	jmp    *0x3bce(%rip)        # 4ef8 <__stack_chk_fail@GLIBC_2.4>
+    132a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001330 <mmap@plt>:
+    1330:	f3 0f 1e fa          	endbr64
+    1334:	ff 25 c6 3b 00 00    	jmp    *0x3bc6(%rip)        # 4f00 <mmap@GLIBC_2.2.5>
+    133a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001340 <snprintf@plt>:
+    1340:	f3 0f 1e fa          	endbr64
+    1344:	ff 25 be 3b 00 00    	jmp    *0x3bbe(%rip)        # 4f08 <snprintf@GLIBC_2.2.5>
+    134a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001350 <nanosleep@plt>:
+    1350:	f3 0f 1e fa          	endbr64
+    1354:	ff 25 b6 3b 00 00    	jmp    *0x3bb6(%rip)        # 4f10 <nanosleep@GLIBC_2.2.5>
+    135a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001360 <strrchr@plt>:
+    1360:	f3 0f 1e fa          	endbr64
+    1364:	ff 25 ae 3b 00 00    	jmp    *0x3bae(%rip)        # 4f18 <strrchr@GLIBC_2.2.5>
+    136a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001370 <ftruncate@plt>:
+    1370:	f3 0f 1e fa          	endbr64
+    1374:	ff 25 a6 3b 00 00    	jmp    *0x3ba6(%rip)        # 4f20 <ftruncate@GLIBC_2.2.5>
+    137a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001380 <fputs@plt>:
+    1380:	f3 0f 1e fa          	endbr64
+    1384:	ff 25 9e 3b 00 00    	jmp    *0x3b9e(%rip)        # 4f28 <fputs@GLIBC_2.2.5>
+    138a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001390 <close@plt>:
+    1390:	f3 0f 1e fa          	endbr64
+    1394:	ff 25 96 3b 00 00    	jmp    *0x3b96(%rip)        # 4f30 <close@GLIBC_2.2.5>
+    139a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000013a0 <pthread_cond_signal@plt>:
+    13a0:	f3 0f 1e fa          	endbr64
+    13a4:	ff 25 8e 3b 00 00    	jmp    *0x3b8e(%rip)        # 4f38 <pthread_cond_signal@GLIBC_2.3.2>
+    13aa:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000013b0 <strcmp@plt>:
+    13b0:	f3 0f 1e fa          	endbr64
+    13b4:	ff 25 86 3b 00 00    	jmp    *0x3b86(%rip)        # 4f40 <strcmp@GLIBC_2.2.5>
+    13ba:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000013c0 <ftell@plt>:
+    13c0:	f3 0f 1e fa          	endbr64
+    13c4:	ff 25 7e 3b 00 00    	jmp    *0x3b7e(%rip)        # 4f48 <ftell@GLIBC_2.2.5>
+    13ca:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000013d0 <time@plt>:
+    13d0:	f3 0f 1e fa          	endbr64
+    13d4:	ff 25 76 3b 00 00    	jmp    *0x3b76(%rip)        # 4f50 <time@GLIBC_2.2.5>
+    13da:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000013e0 <pthread_mutex_unlock@plt>:
+    13e0:	f3 0f 1e fa          	endbr64
+    13e4:	ff 25 6e 3b 00 00    	jmp    *0x3b6e(%rip)        # 4f58 <pthread_mutex_unlock@GLIBC_2.2.5>
+    13ea:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000013f0 <fflush@plt>:
+    13f0:	f3 0f 1e fa          	endbr64
+    13f4:	ff 25 66 3b 00 00    	jmp    *0x3b66(%rip)        # 4f60 <fflush@GLIBC_2.2.5>
+    13fa:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001400 <mkstemp@plt>:
+    1400:	f3 0f 1e fa          	endbr64
+    1404:	ff 25 5e 3b 00 00    	jmp    *0x3b5e(%rip)        # 4f68 <mkstemp@GLIBC_2.2.5>
+    140a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001410 <fseek@plt>:
+    1410:	f3 0f 1e fa          	endbr64
+    1414:	ff 25 56 3b 00 00    	jmp    *0x3b56(%rip)        # 4f70 <fseek@GLIBC_2.2.5>
+    141a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001420 <__vsnprintf_chk@plt>:
+    1420:	f3 0f 1e fa          	endbr64
+    1424:	ff 25 4e 3b 00 00    	jmp    *0x3b4e(%rip)        # 4f78 <__vsnprintf_chk@GLIBC_2.3.4>
+    142a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001430 <munmap@plt>:
+    1430:	f3 0f 1e fa          	endbr64
+    1434:	ff 25 46 3b 00 00    	jmp    *0x3b46(%rip)        # 4f80 <munmap@GLIBC_2.2.5>
+    143a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001440 <__printf_chk@plt>:
+    1440:	f3 0f 1e fa          	endbr64
+    1444:	ff 25 3e 3b 00 00    	jmp    *0x3b3e(%rip)        # 4f88 <__printf_chk@GLIBC_2.3.4>
+    144a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001450 <pthread_create@plt>:
+    1450:	f3 0f 1e fa          	endbr64
+    1454:	ff 25 36 3b 00 00    	jmp    *0x3b36(%rip)        # 4f90 <pthread_create@GLIBC_2.34>
+    145a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001460 <strftime@plt>:
+    1460:	f3 0f 1e fa          	endbr64
+    1464:	ff 25 2e 3b 00 00    	jmp    *0x3b2e(%rip)        # 4f98 <strftime@GLIBC_2.2.5>
+    146a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001470 <fopen@plt>:
+    1470:	f3 0f 1e fa          	endbr64
+    1474:	ff 25 26 3b 00 00    	jmp    *0x3b26(%rip)        # 4fa0 <fopen@GLIBC_2.2.5>
+    147a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001480 <strtoul@plt>:
+    1480:	f3 0f 1e fa          	endbr64
+    1484:	ff 25 1e 3b 00 00    	jmp    *0x3b1e(%rip)        # 4fa8 <strtoul@GLIBC_2.2.5>
+    148a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+0000000000001490 <__fprintf_chk@plt>:
+    1490:	f3 0f 1e fa          	endbr64
+    1494:	ff 25 16 3b 00 00    	jmp    *0x3b16(%rip)        # 4fb0 <__fprintf_chk@GLIBC_2.3.4>
+    149a:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000014a0 <pthread_join@plt>:
+    14a0:	f3 0f 1e fa          	endbr64
+    14a4:	ff 25 0e 3b 00 00    	jmp    *0x3b0e(%rip)        # 4fb8 <pthread_join@GLIBC_2.34>
+    14aa:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000014b0 <strerror@plt>:
+    14b0:	f3 0f 1e fa          	endbr64
+    14b4:	ff 25 06 3b 00 00    	jmp    *0x3b06(%rip)        # 4fc0 <strerror@GLIBC_2.2.5>
+    14ba:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000014c0 <pthread_mutex_lock@plt>:
+    14c0:	f3 0f 1e fa          	endbr64
+    14c4:	ff 25 fe 3a 00 00    	jmp    *0x3afe(%rip)        # 4fc8 <pthread_mutex_lock@GLIBC_2.2.5>
+    14ca:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+00000000000014d0 <rand@plt>:
+    14d0:	f3 0f 1e fa          	endbr64
+    14d4:	ff 25 f6 3a 00 00    	jmp    *0x3af6(%rip)        # 4fd0 <rand@GLIBC_2.2.5>
+    14da:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+
+Disassembly of section .text:
+
+00000000000014e0 <main>:
+    14e0:	f3 0f 1e fa          	endbr64
+    14e4:	41 57                	push   %r15
+    14e6:	41 56                	push   %r14
+    14e8:	41 55                	push   %r13
+    14ea:	41 54                	push   %r12
+    14ec:	55                   	push   %rbp
+    14ed:	53                   	push   %rbx
+    14ee:	48 83 ec 58          	sub    $0x58,%rsp
+    14f2:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    14f9:	00 00 
+    14fb:	48 89 44 24 48       	mov    %rax,0x48(%rsp)
+    1500:	31 c0                	xor    %eax,%eax
+    1502:	48 c7 44 24 10 00 00 	movq   $0x0,0x10(%rsp)
+    1509:	00 00 
+    150b:	83 ff 01             	cmp    $0x1,%edi
+    150e:	0f 8e f0 00 00 00    	jle    1604 <main+0x124>
+    1514:	48 8d 44 24 10       	lea    0x10(%rsp),%rax
+    1519:	89 fd                	mov    %edi,%ebp
+    151b:	49 89 f4             	mov    %rsi,%r12
+    151e:	41 bf 01 00 00 00    	mov    $0x1,%r15d
+    1524:	48 89 04 24          	mov    %rax,(%rsp)
+    1528:	4c 8d 35 db 1b 00 00 	lea    0x1bdb(%rip),%r14        # 310a <_IO_stdin_used+0x10a>
+    152f:	e9 87 00 00 00       	jmp    15bb <main+0xdb>
+    1534:	0f 1f 40 00          	nopl   0x0(%rax)
+    1538:	41 83 c7 01          	add    $0x1,%r15d
+    153c:	41 39 ef             	cmp    %ebp,%r15d
+    153f:	0f 8d 1e 06 00 00    	jge    1b63 <main+0x683>
+    1545:	e8 56 fd ff ff       	call   12a0 <__errno_location@plt>
+    154a:	4f 8d 6c 2c 08       	lea    0x8(%r12,%r13,1),%r13
+    154f:	48 8b 34 24          	mov    (%rsp),%rsi
+    1553:	ba 0a 00 00 00       	mov    $0xa,%edx
+    1558:	c7 00 00 00 00 00    	movl   $0x0,(%rax)
+    155e:	49 8b 7d 00          	mov    0x0(%r13),%rdi
+    1562:	48 89 c3             	mov    %rax,%rbx
+    1565:	e8 16 ff ff ff       	call   1480 <strtoul@plt>
+    156a:	49 8b 55 00          	mov    0x0(%r13),%rdx
+    156e:	80 3a 2d             	cmpb   $0x2d,(%rdx)
+    1571:	0f 84 9f 04 00 00    	je     1a16 <main+0x536>
+    1577:	48 8b 74 24 10       	mov    0x10(%rsp),%rsi
+    157c:	48 39 f2             	cmp    %rsi,%rdx
+    157f:	0f 84 91 04 00 00    	je     1a16 <main+0x536>
+    1585:	80 3e 00             	cmpb   $0x0,(%rsi)
+    1588:	0f 85 88 04 00 00    	jne    1a16 <main+0x536>
+    158e:	83 3b 22             	cmpl   $0x22,(%rbx)
+    1591:	0f 84 7f 04 00 00    	je     1a16 <main+0x536>
+    1597:	48 8d 90 80 da ff ff 	lea    -0x2580(%rax),%rdx
+    159e:	b9 7f da ff ff       	mov    $0xffffda7f,%ecx
+    15a3:	48 39 d1             	cmp    %rdx,%rcx
+    15a6:	0f 82 6a 04 00 00    	jb     1a16 <main+0x536>
+    15ac:	89 05 62 3a 00 00    	mov    %eax,0x3a62(%rip)        # 5014 <baud_rate>
+    15b2:	41 83 c7 01          	add    $0x1,%r15d
+    15b6:	44 39 fd             	cmp    %r15d,%ebp
+    15b9:	7e 49                	jle    1604 <main+0x124>
+    15bb:	49 63 c7             	movslq %r15d,%rax
+    15be:	4c 89 f6             	mov    %r14,%rsi
+    15c1:	49 8b 1c c4          	mov    (%r12,%rax,8),%rbx
+    15c5:	4c 8d 2c c5 00 00 00 	lea    0x0(,%rax,8),%r13
+    15cc:	00 
+    15cd:	48 89 df             	mov    %rbx,%rdi
+    15d0:	e8 db fd ff ff       	call   13b0 <strcmp@plt>
+    15d5:	85 c0                	test   %eax,%eax
+    15d7:	0f 84 5b ff ff ff    	je     1538 <main+0x58>
+    15dd:	48 8d 35 47 1b 00 00 	lea    0x1b47(%rip),%rsi        # 312b <_IO_stdin_used+0x12b>
+    15e4:	48 89 df             	mov    %rbx,%rdi
+    15e7:	e8 c4 fd ff ff       	call   13b0 <strcmp@plt>
+    15ec:	85 c0                	test   %eax,%eax
+    15ee:	0f 85 e4 03 00 00    	jne    19d8 <main+0x4f8>
+    15f4:	41 83 c7 01          	add    $0x1,%r15d
+    15f8:	c6 05 01 3c 00 00 01 	movb   $0x1,0x3c01(%rip)        # 5200 <verbose_logging_enabled>
+    15ff:	44 39 fd             	cmp    %r15d,%ebp
+    1602:	7f b7                	jg     15bb <main+0xdb>
+    1604:	48 8d 1d 55 3c 00 00 	lea    0x3c55(%rip),%rbx        # 5260 <base_log_path>
+    160b:	48 8b 0d 0e 3a 00 00 	mov    0x3a0e(%rip),%rcx        # 5020 <log_file_path>
+    1612:	31 c0                	xor    %eax,%eax
+    1614:	48 8d 15 a4 1b 00 00 	lea    0x1ba4(%rip),%rdx        # 31bf <_IO_stdin_used+0x1bf>
+    161b:	be 00 04 00 00       	mov    $0x400,%esi
+    1620:	48 89 df             	mov    %rbx,%rdi
+    1623:	e8 18 fd ff ff       	call   1340 <snprintf@plt>
+    1628:	3d ff 03 00 00       	cmp    $0x3ff,%eax
+    162d:	0f 87 48 07 00 00    	ja     1d7b <main+0x89b>
+    1633:	4c 8d 25 26 40 00 00 	lea    0x4026(%rip),%r12        # 5660 <log_mutex>
+    163a:	4c 89 e7             	mov    %r12,%rdi
+    163d:	e8 7e fe ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    1642:	48 8d 35 1b 1a 00 00 	lea    0x1a1b(%rip),%rsi        # 3064 <_IO_stdin_used+0x64>
+    1649:	48 89 df             	mov    %rbx,%rdi
+    164c:	e8 1f fe ff ff       	call   1470 <fopen@plt>
+    1651:	4c 89 e7             	mov    %r12,%rdi
+    1654:	48 89 05 2d 40 00 00 	mov    %rax,0x402d(%rip)        # 5688 <log_file>
+    165b:	e8 80 fd ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    1660:	48 83 3d 20 40 00 00 	cmpq   $0x0,0x4020(%rip)        # 5688 <log_file>
+    1667:	00 
+    1668:	0f 84 c6 07 00 00    	je     1e34 <main+0x954>
+    166e:	48 8d 2d 14 1a 00 00 	lea    0x1a14(%rip),%rbp        # 3089 <_IO_stdin_used+0x89>
+    1675:	48 8d 35 dd 1a 00 00 	lea    0x1add(%rip),%rsi        # 3159 <_IO_stdin_used+0x159>
+    167c:	31 c0                	xor    %eax,%eax
+    167e:	48 89 ef             	mov    %rbp,%rdi
+    1681:	4c 8d 6c 24 30       	lea    0x30(%rsp),%r13
+    1686:	e8 25 09 00 00       	call   1fb0 <logger_write>
+    168b:	8b 15 83 39 00 00    	mov    0x3983(%rip),%edx        # 5014 <baud_rate>
+    1691:	48 89 ef             	mov    %rbp,%rdi
+    1694:	31 c0                	xor    %eax,%eax
+    1696:	48 8d 35 d4 1a 00 00 	lea    0x1ad4(%rip),%rsi        # 3171 <_IO_stdin_used+0x171>
+    169d:	e8 0e 09 00 00       	call   1fb0 <logger_write>
+    16a2:	66 0f 6f 05 26 20 00 	movdqa 0x2026(%rip),%xmm0        # 36d0 <_IO_stdin_used+0x6d0>
+    16a9:	00 
+    16aa:	4c 89 ef             	mov    %r13,%rdi
+    16ad:	c7 44 24 40 58 58 58 	movl   $0x585858,0x40(%rsp)
+    16b4:	00 
+    16b5:	c7 44 24 28 cd ab 34 	movl   $0x1234abcd,0x28(%rsp)
+    16bc:	12 
+    16bd:	0f 29 44 24 30       	movaps %xmm0,0x30(%rsp)
+    16c2:	e8 39 fd ff ff       	call   1400 <mkstemp@plt>
+    16c7:	89 c3                	mov    %eax,%ebx
+    16c9:	83 f8 ff             	cmp    $0xffffffff,%eax
+    16cc:	0f 84 29 07 00 00    	je     1dfb <main+0x91b>
+    16d2:	be 40 00 00 00       	mov    $0x40,%esi
+    16d7:	89 c7                	mov    %eax,%edi
+    16d9:	e8 92 fc ff ff       	call   1370 <ftruncate@plt>
+    16de:	83 c0 01             	add    $0x1,%eax
+    16e1:	0f 84 d5 06 00 00    	je     1dbc <main+0x8dc>
+    16e7:	48 8d 74 24 28       	lea    0x28(%rsp),%rsi
+    16ec:	ba 04 00 00 00       	mov    $0x4,%edx
+    16f1:	89 df                	mov    %ebx,%edi
+    16f3:	e8 e8 fb ff ff       	call   12e0 <write@plt>
+    16f8:	48 83 f8 04          	cmp    $0x4,%rax
+    16fc:	0f 85 2c 06 00 00    	jne    1d2e <main+0x84e>
+    1702:	45 31 c9             	xor    %r9d,%r9d
+    1705:	41 89 d8             	mov    %ebx,%r8d
+    1708:	b9 01 00 00 00       	mov    $0x1,%ecx
+    170d:	ba 01 00 00 00       	mov    $0x1,%edx
+    1712:	be 40 00 00 00       	mov    $0x40,%esi
+    1717:	31 ff                	xor    %edi,%edi
+    1719:	e8 12 fc ff ff       	call   1330 <mmap@plt>
+    171e:	48 89 05 d3 3a 00 00 	mov    %rax,0x3ad3(%rip)        # 51f8 <chip_id_mapping>
+    1725:	48 83 f8 ff          	cmp    $0xffffffffffffffff,%rax
+    1729:	0f 84 a8 06 00 00    	je     1dd7 <main+0x8f7>
+    172f:	89 df                	mov    %ebx,%edi
+    1731:	48 89 05 b8 3a 00 00 	mov    %rax,0x3ab8(%rip)        # 51f0 <chip_id>
+    1738:	e8 53 fc ff ff       	call   1390 <close@plt>
+    173d:	4c 89 ef             	mov    %r13,%rdi
+    1740:	e8 6b fb ff ff       	call   12b0 <unlink@plt>
+    1745:	48 8b 05 a4 3a 00 00 	mov    0x3aa4(%rip),%rax        # 51f0 <chip_id>
+    174c:	48 8d 35 37 1a 00 00 	lea    0x1a37(%rip),%rsi        # 318a <_IO_stdin_used+0x18a>
+    1753:	48 89 ef             	mov    %rbp,%rdi
+    1756:	8b 10                	mov    (%rax),%edx
+    1758:	31 c0                	xor    %eax,%eax
+    175a:	e8 51 08 00 00       	call   1fb0 <logger_write>
+    175f:	31 c9                	xor    %ecx,%ecx
+    1761:	48 8d 7c 24 20       	lea    0x20(%rsp),%rdi
+    1766:	48 8d 15 93 0d 00 00 	lea    0xd93(%rip),%rdx        # 2500 <event_consumer>
+    176d:	31 f6                	xor    %esi,%esi
+    176f:	e8 dc fc ff ff       	call   1450 <pthread_create@plt>
+    1774:	85 c0                	test   %eax,%eax
+    1776:	0f 85 de 02 00 00    	jne    1a5a <main+0x57a>
+    177c:	31 c9                	xor    %ecx,%ecx
+    177e:	48 8d 7c 24 18       	lea    0x18(%rsp),%rdi
+    1783:	48 8d 15 06 10 00 00 	lea    0x1006(%rip),%rdx        # 2790 <isr_simulator>
+    178a:	31 f6                	xor    %esi,%esi
+    178c:	e8 bf fc ff ff       	call   1450 <pthread_create@plt>
+    1791:	85 c0                	test   %eax,%eax
+    1793:	0f 85 c8 04 00 00    	jne    1c61 <main+0x781>
+    1799:	31 c9                	xor    %ecx,%ecx
+    179b:	48 8d 7c 24 28       	lea    0x28(%rsp),%rdi
+    17a0:	48 8d 15 a9 10 00 00 	lea    0x10a9(%rip),%rdx        # 2850 <watchdog_thread>
+    17a7:	31 f6                	xor    %esi,%esi
+    17a9:	e8 a2 fc ff ff       	call   1450 <pthread_create@plt>
+    17ae:	85 c0                	test   %eax,%eax
+    17b0:	0f 85 f0 04 00 00    	jne    1ca6 <main+0x7c6>
+    17b6:	4c 8d 35 e3 38 00 00 	lea    0x38e3(%rip),%r14        # 50a0 <uart_operation_mutex>
+    17bd:	44 8b 3d 50 38 00 00 	mov    0x3850(%rip),%r15d        # 5014 <baud_rate>
+    17c4:	4c 89 f7             	mov    %r14,%rdi
+    17c7:	e8 f4 fc ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    17cc:	48 8d 15 ef 19 00 00 	lea    0x19ef(%rip),%rdx        # 31c2 <_IO_stdin_used+0x1c2>
+    17d3:	be 01 00 00 00       	mov    $0x1,%esi
+    17d8:	31 ff                	xor    %edi,%edi
+    17da:	e8 d1 0e 00 00       	call   26b0 <uart_try_transition>
+    17df:	89 c3                	mov    %eax,%ebx
+    17e1:	85 c0                	test   %eax,%eax
+    17e3:	0f 85 02 05 00 00    	jne    1ceb <main+0x80b>
+    17e9:	4c 8d 2d 30 3a 00 00 	lea    0x3a30(%rip),%r13        # 5220 <state_mutex>
+    17f0:	4c 89 ef             	mov    %r13,%rdi
+    17f3:	e8 c8 fc ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    17f8:	44 89 3d ed 39 00 00 	mov    %r15d,0x39ed(%rip)        # 51ec <uart_hw+0xc>
+    17ff:	4c 89 ef             	mov    %r13,%rdi
+    1802:	8b 05 d8 39 00 00    	mov    0x39d8(%rip),%eax        # 51e0 <uart_hw>
+    1808:	83 c8 01             	or     $0x1,%eax
+    180b:	89 05 cf 39 00 00    	mov    %eax,0x39cf(%rip)        # 51e0 <uart_hw>
+    1811:	8b 05 c9 39 00 00    	mov    0x39c9(%rip),%eax        # 51e0 <uart_hw>
+    1817:	83 c8 08             	or     $0x8,%eax
+    181a:	89 05 c0 39 00 00    	mov    %eax,0x39c0(%rip)        # 51e0 <uart_hw>
+    1820:	8b 05 ba 39 00 00    	mov    0x39ba(%rip),%eax        # 51e0 <uart_hw>
+    1826:	83 c8 04             	or     $0x4,%eax
+    1829:	89 05 b1 39 00 00    	mov    %eax,0x39b1(%rip)        # 51e0 <uart_hw>
+    182f:	e8 ac fb ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    1834:	4c 89 f7             	mov    %r14,%rdi
+    1837:	e8 a4 fb ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    183c:	31 f6                	xor    %esi,%esi
+    183e:	31 ff                	xor    %edi,%edi
+    1840:	e8 6b 0b 00 00       	call   23b0 <queue_push.isra.0>
+    1845:	8b 05 99 39 00 00    	mov    0x3999(%rip),%eax        # 51e4 <uart_hw+0x4>
+    184b:	4c 89 f7             	mov    %r14,%rdi
+    184e:	0c 80                	or     $0x80,%al
+    1850:	89 05 8e 39 00 00    	mov    %eax,0x398e(%rip)        # 51e4 <uart_hw+0x4>
+    1856:	e8 65 fc ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    185b:	be 02 00 00 00       	mov    $0x2,%esi
+    1860:	bf 01 00 00 00       	mov    $0x1,%edi
+    1865:	48 8d 15 82 19 00 00 	lea    0x1982(%rip),%rdx        # 31ee <_IO_stdin_used+0x1ee>
+    186c:	e8 3f 0e 00 00       	call   26b0 <uart_try_transition>
+    1871:	85 c0                	test   %eax,%eax
+    1873:	0f 85 33 05 00 00    	jne    1dac <main+0x8cc>
+    1879:	4c 89 ef             	mov    %r13,%rdi
+    187c:	e8 3f fc ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    1881:	44 8b 3d 5c 39 00 00 	mov    0x395c(%rip),%r15d        # 51e4 <uart_hw+0x4>
+    1888:	41 81 e7 80 00 00 00 	and    $0x80,%r15d
+    188f:	74 28                	je     18b9 <main+0x3d9>
+    1891:	c7 05 4d 39 00 00 48 	movl   $0x48,0x394d(%rip)        # 51e8 <uart_hw+0x8>
+    1898:	00 00 00 
+    189b:	8b 05 43 39 00 00    	mov    0x3943(%rip),%eax        # 51e4 <uart_hw+0x4>
+    18a1:	a8 80                	test   $0x80,%al
+    18a3:	0f 84 f8 04 00 00    	je     1da1 <main+0x8c1>
+    18a9:	c7 05 35 39 00 00 69 	movl   $0x69,0x3935(%rip)        # 51e8 <uart_hw+0x8>
+    18b0:	00 00 00 
+    18b3:	41 bf 02 00 00 00    	mov    $0x2,%r15d
+    18b9:	4c 89 ef             	mov    %r13,%rdi
+    18bc:	e8 1f fb ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    18c1:	be 01 00 00 00       	mov    $0x1,%esi
+    18c6:	bf 02 00 00 00       	mov    $0x2,%edi
+    18cb:	48 8d 15 32 19 00 00 	lea    0x1932(%rip),%rdx        # 3204 <_IO_stdin_used+0x204>
+    18d2:	e8 d9 0d 00 00       	call   26b0 <uart_try_transition>
+    18d7:	4c 89 f7             	mov    %r14,%rdi
+    18da:	e8 01 fb ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    18df:	44 89 fe             	mov    %r15d,%esi
+    18e2:	31 ff                	xor    %edi,%edi
+    18e4:	e8 c7 0a 00 00       	call   23b0 <queue_push.isra.0>
+    18e9:	44 89 fa             	mov    %r15d,%edx
+    18ec:	48 8d 35 5d 1d 00 00 	lea    0x1d5d(%rip),%rsi        # 3650 <_IO_stdin_used+0x650>
+    18f3:	31 c0                	xor    %eax,%eax
+    18f5:	48 89 ef             	mov    %rbp,%rdi
+    18f8:	e8 b3 06 00 00       	call   1fb0 <logger_write>
+    18fd:	4c 89 f7             	mov    %r14,%rdi
+    1900:	c7 05 de 38 00 00 41 	movl   $0x41,0x38de(%rip)        # 51e8 <uart_hw+0x8>
+    1907:	00 00 00 
+    190a:	e8 b1 fb ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    190f:	be 03 00 00 00       	mov    $0x3,%esi
+    1914:	bf 01 00 00 00       	mov    $0x1,%edi
+    1919:	48 8d 15 fb 18 00 00 	lea    0x18fb(%rip),%rdx        # 321b <_IO_stdin_used+0x21b>
+    1920:	e8 8b 0d 00 00       	call   26b0 <uart_try_transition>
+    1925:	85 c0                	test   %eax,%eax
+    1927:	0f 85 f7 04 00 00    	jne    1e24 <main+0x944>
+    192d:	4c 89 ef             	mov    %r13,%rdi
+    1930:	e8 8b fb ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    1935:	4c 89 ef             	mov    %r13,%rdi
+    1938:	8b 05 aa 38 00 00    	mov    0x38aa(%rip),%eax        # 51e8 <uart_hw+0x8>
+    193e:	8b 05 a4 38 00 00    	mov    0x38a4(%rip),%eax        # 51e8 <uart_hw+0x8>
+    1944:	e8 97 fa ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    1949:	be 01 00 00 00       	mov    $0x1,%esi
+    194e:	bf 03 00 00 00       	mov    $0x3,%edi
+    1953:	48 8d 15 d4 18 00 00 	lea    0x18d4(%rip),%rdx        # 322e <_IO_stdin_used+0x22e>
+    195a:	e8 51 0d 00 00       	call   26b0 <uart_try_transition>
+    195f:	4c 89 f7             	mov    %r14,%rdi
+    1962:	e8 79 fa ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    1967:	be 02 00 00 00       	mov    $0x2,%esi
+    196c:	bf 01 00 00 00       	mov    $0x1,%edi
+    1971:	e8 3a 0a 00 00       	call   23b0 <queue_push.isra.0>
+    1976:	ba 02 00 00 00       	mov    $0x2,%edx
+    197b:	48 8d 35 c0 18 00 00 	lea    0x18c0(%rip),%rsi        # 3242 <_IO_stdin_used+0x242>
+    1982:	48 89 ef             	mov    %rbp,%rdi
+    1985:	31 c0                	xor    %eax,%eax
+    1987:	e8 24 06 00 00       	call   1fb0 <logger_write>
+    198c:	4c 8d 35 8d 37 00 00 	lea    0x378d(%rip),%r14        # 5120 <queue_mutex>
+    1993:	4c 89 f7             	mov    %r14,%rdi
+    1996:	e8 25 fb ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    199b:	44 8b 3d aa 37 00 00 	mov    0x37aa(%rip),%r15d        # 514c <count>
+    19a2:	4c 89 f7             	mov    %r14,%rdi
+    19a5:	e8 36 fa ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    19aa:	48 8d 35 af 18 00 00 	lea    0x18af(%rip),%rsi        # 3260 <_IO_stdin_used+0x260>
+    19b1:	bf 02 00 00 00       	mov    $0x2,%edi
+    19b6:	31 c0                	xor    %eax,%eax
+    19b8:	44 89 fa             	mov    %r15d,%edx
+    19bb:	e8 80 fa ff ff       	call   1440 <__printf_chk@plt>
+    19c0:	c6 44 24 0f 01       	movb   $0x1,0xf(%rsp)
+    19c5:	c6 44 24 0e 01       	movb   $0x1,0xe(%rsp)
+    19ca:	c6 04 24 01          	movb   $0x1,(%rsp)
+    19ce:	e9 c7 00 00 00       	jmp    1a9a <main+0x5ba>
+    19d3:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+    19d8:	48 8d 35 56 17 00 00 	lea    0x1756(%rip),%rsi        # 3135 <_IO_stdin_used+0x135>
+    19df:	48 89 df             	mov    %rbx,%rdi
+    19e2:	e8 c9 f9 ff ff       	call   13b0 <strcmp@plt>
+    19e7:	85 c0                	test   %eax,%eax
+    19e9:	0f 85 53 02 00 00    	jne    1c42 <main+0x762>
+    19ef:	41 83 c7 01          	add    $0x1,%r15d
+    19f3:	41 39 ef             	cmp    %ebp,%r15d
+    19f6:	0f 8d 84 01 00 00    	jge    1b80 <main+0x6a0>
+    19fc:	4b 8b 44 2c 08       	mov    0x8(%r12,%r13,1),%rax
+    1a01:	80 38 00             	cmpb   $0x0,(%rax)
+    1a04:	0f 84 76 01 00 00    	je     1b80 <main+0x6a0>
+    1a0a:	48 89 05 0f 36 00 00 	mov    %rax,0x360f(%rip)        # 5020 <log_file_path>
+    1a11:	e9 9c fb ff ff       	jmp    15b2 <main+0xd2>
+    1a16:	48 8b 3d 43 36 00 00 	mov    0x3643(%rip),%rdi        # 5060 <stderr@GLIBC_2.2.5>
+    1a1d:	48 8d 15 ed 16 00 00 	lea    0x16ed(%rip),%rdx        # 3111 <_IO_stdin_used+0x111>
+    1a24:	be 02 00 00 00       	mov    $0x2,%esi
+    1a29:	31 c0                	xor    %eax,%eax
+    1a2b:	e8 60 fa ff ff       	call   1490 <__fprintf_chk@plt>
+    1a30:	bb 01 00 00 00       	mov    $0x1,%ebx
+    1a35:	48 8b 44 24 48       	mov    0x48(%rsp),%rax
+    1a3a:	64 48 2b 04 25 28 00 	sub    %fs:0x28,%rax
+    1a41:	00 00 
+    1a43:	0f 85 1b 04 00 00    	jne    1e64 <main+0x984>
+    1a49:	48 83 c4 58          	add    $0x58,%rsp
+    1a4d:	89 d8                	mov    %ebx,%eax
+    1a4f:	5b                   	pop    %rbx
+    1a50:	5d                   	pop    %rbp
+    1a51:	41 5c                	pop    %r12
+    1a53:	41 5d                	pop    %r13
+    1a55:	41 5e                	pop    %r14
+    1a57:	41 5f                	pop    %r15
+    1a59:	c3                   	ret
+    1a5a:	89 c7                	mov    %eax,%edi
+    1a5c:	bb 01 00 00 00       	mov    $0x1,%ebx
+    1a61:	4c 8d 2d b8 37 00 00 	lea    0x37b8(%rip),%r13        # 5220 <state_mutex>
+    1a68:	e8 43 fa ff ff       	call   14b0 <strerror@plt>
+    1a6d:	48 8d 35 84 1b 00 00 	lea    0x1b84(%rip),%rsi        # 35f8 <_IO_stdin_used+0x5f8>
+    1a74:	48 8d 3d b4 15 00 00 	lea    0x15b4(%rip),%rdi        # 302f <_IO_stdin_used+0x2f>
+    1a7b:	48 89 c2             	mov    %rax,%rdx
+    1a7e:	31 c0                	xor    %eax,%eax
+    1a80:	4c 8d 35 99 36 00 00 	lea    0x3699(%rip),%r14        # 5120 <queue_mutex>
+    1a87:	e8 24 05 00 00       	call   1fb0 <logger_write>
+    1a8c:	c6 44 24 0f 00       	movb   $0x0,0xf(%rsp)
+    1a91:	c6 44 24 0e 00       	movb   $0x0,0xe(%rsp)
+    1a96:	c6 04 24 00          	movb   $0x0,(%rsp)
+    1a9a:	4c 89 ef             	mov    %r13,%rdi
+    1a9d:	e8 1e fa ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    1aa2:	44 8b 3d d7 35 00 00 	mov    0x35d7(%rip),%r15d        # 5080 <uart_state>
+    1aa9:	4c 89 ef             	mov    %r13,%rdi
+    1aac:	e8 2f f9 ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    1ab1:	45 85 ff             	test   %r15d,%r15d
+    1ab4:	0f 85 f6 00 00 00    	jne    1bb0 <main+0x6d0>
+    1aba:	4c 89 f7             	mov    %r14,%rdi
+    1abd:	e8 fe f9 ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    1ac2:	48 8d 3d 17 36 00 00 	lea    0x3617(%rip),%rdi        # 50e0 <queue_not_empty>
+    1ac9:	c6 05 48 35 00 00 00 	movb   $0x0,0x3548(%rip)        # 5018 <running>
+    1ad0:	e8 fb f7 ff ff       	call   12d0 <pthread_cond_broadcast@plt>
+    1ad5:	4c 89 f7             	mov    %r14,%rdi
+    1ad8:	e8 03 f9 ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    1add:	80 7c 24 0e 00       	cmpb   $0x0,0xe(%rsp)
+    1ae2:	0f 85 b7 00 00 00    	jne    1b9f <main+0x6bf>
+    1ae8:	80 7c 24 0f 00       	cmpb   $0x0,0xf(%rsp)
+    1aed:	0f 85 3e 01 00 00    	jne    1c31 <main+0x751>
+    1af3:	80 3c 24 00          	cmpb   $0x0,(%rsp)
+    1af7:	0f 85 23 01 00 00    	jne    1c20 <main+0x740>
+    1afd:	48 8b 3d f4 36 00 00 	mov    0x36f4(%rip),%rdi        # 51f8 <chip_id_mapping>
+    1b04:	48 85 ff             	test   %rdi,%rdi
+    1b07:	74 1a                	je     1b23 <main+0x643>
+    1b09:	be 40 00 00 00       	mov    $0x40,%esi
+    1b0e:	e8 1d f9 ff ff       	call   1430 <munmap@plt>
+    1b13:	31 d2                	xor    %edx,%edx
+    1b15:	48 89 15 dc 36 00 00 	mov    %rdx,0x36dc(%rip)        # 51f8 <chip_id_mapping>
+    1b1c:	48 89 15 cd 36 00 00 	mov    %rdx,0x36cd(%rip)        # 51f0 <chip_id>
+    1b23:	48 8d 35 52 17 00 00 	lea    0x1752(%rip),%rsi        # 327c <_IO_stdin_used+0x27c>
+    1b2a:	48 89 ef             	mov    %rbp,%rdi
+    1b2d:	31 c0                	xor    %eax,%eax
+    1b2f:	e8 7c 04 00 00       	call   1fb0 <logger_write>
+    1b34:	4c 89 e7             	mov    %r12,%rdi
+    1b37:	e8 84 f9 ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    1b3c:	48 8b 3d 45 3b 00 00 	mov    0x3b45(%rip),%rdi        # 5688 <log_file>
+    1b43:	48 85 ff             	test   %rdi,%rdi
+    1b46:	74 0e                	je     1b56 <main+0x676>
+    1b48:	e8 b3 f7 ff ff       	call   1300 <fclose@plt>
+    1b4d:	31 c0                	xor    %eax,%eax
+    1b4f:	48 89 05 32 3b 00 00 	mov    %rax,0x3b32(%rip)        # 5688 <log_file>
+    1b56:	4c 89 e7             	mov    %r12,%rdi
+    1b59:	e8 82 f8 ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    1b5e:	e9 d2 fe ff ff       	jmp    1a35 <main+0x555>
+    1b63:	48 8b 3d f6 34 00 00 	mov    0x34f6(%rip),%rdi        # 5060 <stderr@GLIBC_2.2.5>
+    1b6a:	48 8d 15 f7 18 00 00 	lea    0x18f7(%rip),%rdx        # 3468 <_IO_stdin_used+0x468>
+    1b71:	be 02 00 00 00       	mov    $0x2,%esi
+    1b76:	e8 15 f9 ff ff       	call   1490 <__fprintf_chk@plt>
+    1b7b:	e9 b0 fe ff ff       	jmp    1a30 <main+0x550>
+    1b80:	48 8b 3d d9 34 00 00 	mov    0x34d9(%rip),%rdi        # 5060 <stderr@GLIBC_2.2.5>
+    1b87:	48 8d 15 ad 15 00 00 	lea    0x15ad(%rip),%rdx        # 313b <_IO_stdin_used+0x13b>
+    1b8e:	be 02 00 00 00       	mov    $0x2,%esi
+    1b93:	31 c0                	xor    %eax,%eax
+    1b95:	e8 f6 f8 ff ff       	call   1490 <__fprintf_chk@plt>
+    1b9a:	e9 91 fe ff ff       	jmp    1a30 <main+0x550>
+    1b9f:	48 8b 7c 24 18       	mov    0x18(%rsp),%rdi
+    1ba4:	31 f6                	xor    %esi,%esi
+    1ba6:	e8 f5 f8 ff ff       	call   14a0 <pthread_join@plt>
+    1bab:	e9 38 ff ff ff       	jmp    1ae8 <main+0x608>
+    1bb0:	48 8d 0d e9 34 00 00 	lea    0x34e9(%rip),%rcx        # 50a0 <uart_operation_mutex>
+    1bb7:	48 89 cf             	mov    %rcx,%rdi
+    1bba:	e8 01 f9 ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    1bbf:	4c 89 ef             	mov    %r13,%rdi
+    1bc2:	e8 f9 f8 ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    1bc7:	44 8b 3d b2 34 00 00 	mov    0x34b2(%rip),%r15d        # 5080 <uart_state>
+    1bce:	31 c9                	xor    %ecx,%ecx
+    1bd0:	4c 89 ef             	mov    %r13,%rdi
+    1bd3:	89 0d 07 36 00 00    	mov    %ecx,0x3607(%rip)        # 51e0 <uart_hw>
+    1bd9:	89 0d a1 34 00 00    	mov    %ecx,0x34a1(%rip)        # 5080 <uart_state>
+    1bdf:	e8 fc f7 ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    1be4:	44 89 ff             	mov    %r15d,%edi
+    1be7:	48 8d 35 8a 1a 00 00 	lea    0x1a8a(%rip),%rsi        # 3678 <_IO_stdin_used+0x678>
+    1bee:	e8 6d 03 00 00       	call   1f60 <uart_state_name>
+    1bf3:	48 89 ef             	mov    %rbp,%rdi
+    1bf6:	48 89 c2             	mov    %rax,%rdx
+    1bf9:	31 c0                	xor    %eax,%eax
+    1bfb:	e8 b0 03 00 00       	call   1fb0 <logger_write>
+    1c00:	48 8d 0d 99 34 00 00 	lea    0x3499(%rip),%rcx        # 50a0 <uart_operation_mutex>
+    1c07:	48 89 cf             	mov    %rcx,%rdi
+    1c0a:	e8 d1 f7 ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    1c0f:	31 f6                	xor    %esi,%esi
+    1c11:	bf 04 00 00 00       	mov    $0x4,%edi
+    1c16:	e8 95 07 00 00       	call   23b0 <queue_push.isra.0>
+    1c1b:	e9 9a fe ff ff       	jmp    1aba <main+0x5da>
+    1c20:	48 8b 7c 24 20       	mov    0x20(%rsp),%rdi
+    1c25:	31 f6                	xor    %esi,%esi
+    1c27:	e8 74 f8 ff ff       	call   14a0 <pthread_join@plt>
+    1c2c:	e9 cc fe ff ff       	jmp    1afd <main+0x61d>
+    1c31:	48 8b 7c 24 28       	mov    0x28(%rsp),%rdi
+    1c36:	31 f6                	xor    %esi,%esi
+    1c38:	e8 63 f8 ff ff       	call   14a0 <pthread_join@plt>
+    1c3d:	e9 b1 fe ff ff       	jmp    1af3 <main+0x613>
+    1c42:	48 8b 3d 17 34 00 00 	mov    0x3417(%rip),%rdi        # 5060 <stderr@GLIBC_2.2.5>
+    1c49:	48 8d 15 40 18 00 00 	lea    0x1840(%rip),%rdx        # 3490 <_IO_stdin_used+0x490>
+    1c50:	be 02 00 00 00       	mov    $0x2,%esi
+    1c55:	31 c0                	xor    %eax,%eax
+    1c57:	e8 34 f8 ff ff       	call   1490 <__fprintf_chk@plt>
+    1c5c:	e9 cf fd ff ff       	jmp    1a30 <main+0x550>
+    1c61:	89 c7                	mov    %eax,%edi
+    1c63:	bb 01 00 00 00       	mov    $0x1,%ebx
+    1c68:	4c 8d 2d b1 35 00 00 	lea    0x35b1(%rip),%r13        # 5220 <state_mutex>
+    1c6f:	e8 3c f8 ff ff       	call   14b0 <strerror@plt>
+    1c74:	48 8d 35 29 15 00 00 	lea    0x1529(%rip),%rsi        # 31a4 <_IO_stdin_used+0x1a4>
+    1c7b:	48 8d 3d ad 13 00 00 	lea    0x13ad(%rip),%rdi        # 302f <_IO_stdin_used+0x2f>
+    1c82:	48 89 c2             	mov    %rax,%rdx
+    1c85:	31 c0                	xor    %eax,%eax
+    1c87:	4c 8d 35 92 34 00 00 	lea    0x3492(%rip),%r14        # 5120 <queue_mutex>
+    1c8e:	e8 1d 03 00 00       	call   1fb0 <logger_write>
+    1c93:	c6 44 24 0f 00       	movb   $0x0,0xf(%rsp)
+    1c98:	c6 44 24 0e 00       	movb   $0x0,0xe(%rsp)
+    1c9d:	c6 04 24 01          	movb   $0x1,(%rsp)
+    1ca1:	e9 f4 fd ff ff       	jmp    1a9a <main+0x5ba>
+    1ca6:	89 c7                	mov    %eax,%edi
+    1ca8:	bb 01 00 00 00       	mov    $0x1,%ebx
+    1cad:	4c 8d 2d 6c 35 00 00 	lea    0x356c(%rip),%r13        # 5220 <state_mutex>
+    1cb4:	e8 f7 f7 ff ff       	call   14b0 <strerror@plt>
+    1cb9:	48 8d 35 68 19 00 00 	lea    0x1968(%rip),%rsi        # 3628 <_IO_stdin_used+0x628>
+    1cc0:	48 8d 3d 68 13 00 00 	lea    0x1368(%rip),%rdi        # 302f <_IO_stdin_used+0x2f>
+    1cc7:	48 89 c2             	mov    %rax,%rdx
+    1cca:	31 c0                	xor    %eax,%eax
+    1ccc:	4c 8d 35 4d 34 00 00 	lea    0x344d(%rip),%r14        # 5120 <queue_mutex>
+    1cd3:	e8 d8 02 00 00       	call   1fb0 <logger_write>
+    1cd8:	c6 44 24 0f 00       	movb   $0x0,0xf(%rsp)
+    1cdd:	c6 44 24 0e 01       	movb   $0x1,0xe(%rsp)
+    1ce2:	c6 04 24 01          	movb   $0x1,(%rsp)
+    1ce6:	e9 af fd ff ff       	jmp    1a9a <main+0x5ba>
+    1ceb:	4c 89 f7             	mov    %r14,%rdi
+    1cee:	bb 01 00 00 00       	mov    $0x1,%ebx
+    1cf3:	4c 8d 2d 26 35 00 00 	lea    0x3526(%rip),%r13        # 5220 <state_mutex>
+    1cfa:	e8 e1 f6 ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    1cff:	48 8d 35 cd 14 00 00 	lea    0x14cd(%rip),%rsi        # 31d3 <_IO_stdin_used+0x1d3>
+    1d06:	31 c0                	xor    %eax,%eax
+    1d08:	48 8d 3d 20 13 00 00 	lea    0x1320(%rip),%rdi        # 302f <_IO_stdin_used+0x2f>
+    1d0f:	e8 9c 02 00 00       	call   1fb0 <logger_write>
+    1d14:	4c 8d 35 05 34 00 00 	lea    0x3405(%rip),%r14        # 5120 <queue_mutex>
+    1d1b:	c6 44 24 0f 01       	movb   $0x1,0xf(%rsp)
+    1d20:	c6 44 24 0e 01       	movb   $0x1,0xe(%rsp)
+    1d25:	c6 04 24 01          	movb   $0x1,(%rsp)
+    1d29:	e9 6c fd ff ff       	jmp    1a9a <main+0x5ba>
+    1d2e:	e8 6d f5 ff ff       	call   12a0 <__errno_location@plt>
+    1d33:	8b 38                	mov    (%rax),%edi
+    1d35:	e8 76 f7 ff ff       	call   14b0 <strerror@plt>
+    1d3a:	48 8d 35 47 18 00 00 	lea    0x1847(%rip),%rsi        # 3588 <_IO_stdin_used+0x588>
+    1d41:	48 89 c2             	mov    %rax,%rdx
+    1d44:	48 8d 3d e4 12 00 00 	lea    0x12e4(%rip),%rdi        # 302f <_IO_stdin_used+0x2f>
+    1d4b:	31 c0                	xor    %eax,%eax
+    1d4d:	e8 5e 02 00 00       	call   1fb0 <logger_write>
+    1d52:	89 df                	mov    %ebx,%edi
+    1d54:	e8 37 f6 ff ff       	call   1390 <close@plt>
+    1d59:	4c 89 ef             	mov    %r13,%rdi
+    1d5c:	e8 4f f5 ff ff       	call   12b0 <unlink@plt>
+    1d61:	48 8d 35 68 18 00 00 	lea    0x1868(%rip),%rsi        # 35d0 <_IO_stdin_used+0x5d0>
+    1d68:	48 8d 3d 15 13 00 00 	lea    0x1315(%rip),%rdi        # 3084 <_IO_stdin_used+0x84>
+    1d6f:	31 c0                	xor    %eax,%eax
+    1d71:	e8 3a 02 00 00       	call   1fb0 <logger_write>
+    1d76:	e9 e4 f9 ff ff       	jmp    175f <main+0x27f>
+    1d7b:	48 8b 3d de 32 00 00 	mov    0x32de(%rip),%rdi        # 5060 <stderr@GLIBC_2.2.5>
+    1d82:	48 8d 15 3f 17 00 00 	lea    0x173f(%rip),%rdx        # 34c8 <_IO_stdin_used+0x4c8>
+    1d89:	be 02 00 00 00       	mov    $0x2,%esi
+    1d8e:	31 c0                	xor    %eax,%eax
+    1d90:	4c 8d 25 c9 38 00 00 	lea    0x38c9(%rip),%r12        # 5660 <log_mutex>
+    1d97:	e8 f4 f6 ff ff       	call   1490 <__fprintf_chk@plt>
+    1d9c:	e9 cd f8 ff ff       	jmp    166e <main+0x18e>
+    1da1:	41 bf 01 00 00 00    	mov    $0x1,%r15d
+    1da7:	e9 0d fb ff ff       	jmp    18b9 <main+0x3d9>
+    1dac:	4c 89 f7             	mov    %r14,%rdi
+    1daf:	e8 2c f6 ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    1db4:	83 ca ff             	or     $0xffffffff,%edx
+    1db7:	e9 30 fb ff ff       	jmp    18ec <main+0x40c>
+    1dbc:	e8 df f4 ff ff       	call   12a0 <__errno_location@plt>
+    1dc1:	8b 38                	mov    (%rax),%edi
+    1dc3:	e8 e8 f6 ff ff       	call   14b0 <strerror@plt>
+    1dc8:	48 8d 35 91 17 00 00 	lea    0x1791(%rip),%rsi        # 3560 <_IO_stdin_used+0x560>
+    1dcf:	48 89 c2             	mov    %rax,%rdx
+    1dd2:	e9 6d ff ff ff       	jmp    1d44 <main+0x864>
+    1dd7:	31 f6                	xor    %esi,%esi
+    1dd9:	48 89 35 18 34 00 00 	mov    %rsi,0x3418(%rip)        # 51f8 <chip_id_mapping>
+    1de0:	e8 bb f4 ff ff       	call   12a0 <__errno_location@plt>
+    1de5:	8b 38                	mov    (%rax),%edi
+    1de7:	e8 c4 f6 ff ff       	call   14b0 <strerror@plt>
+    1dec:	48 8d 35 b5 17 00 00 	lea    0x17b5(%rip),%rsi        # 35a8 <_IO_stdin_used+0x5a8>
+    1df3:	48 89 c2             	mov    %rax,%rdx
+    1df6:	e9 49 ff ff ff       	jmp    1d44 <main+0x864>
+    1dfb:	e8 a0 f4 ff ff       	call   12a0 <__errno_location@plt>
+    1e00:	8b 38                	mov    (%rax),%edi
+    1e02:	e8 a9 f6 ff ff       	call   14b0 <strerror@plt>
+    1e07:	48 8d 35 22 17 00 00 	lea    0x1722(%rip),%rsi        # 3530 <_IO_stdin_used+0x530>
+    1e0e:	48 8d 3d 1a 12 00 00 	lea    0x121a(%rip),%rdi        # 302f <_IO_stdin_used+0x2f>
+    1e15:	48 89 c2             	mov    %rax,%rdx
+    1e18:	31 c0                	xor    %eax,%eax
+    1e1a:	e8 91 01 00 00       	call   1fb0 <logger_write>
+    1e1f:	e9 3d ff ff ff       	jmp    1d61 <main+0x881>
+    1e24:	4c 89 f7             	mov    %r14,%rdi
+    1e27:	e8 b4 f5 ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    1e2c:	83 ca ff             	or     $0xffffffff,%edx
+    1e2f:	e9 47 fb ff ff       	jmp    197b <main+0x49b>
+    1e34:	e8 67 f4 ff ff       	call   12a0 <__errno_location@plt>
+    1e39:	8b 38                	mov    (%rax),%edi
+    1e3b:	e8 70 f6 ff ff       	call   14b0 <strerror@plt>
+    1e40:	48 8b 15 d9 31 00 00 	mov    0x31d9(%rip),%rdx        # 5020 <log_file_path>
+    1e47:	48 8d 35 a2 16 00 00 	lea    0x16a2(%rip),%rsi        # 34f0 <_IO_stdin_used+0x4f0>
+    1e4e:	48 8d 3d da 11 00 00 	lea    0x11da(%rip),%rdi        # 302f <_IO_stdin_used+0x2f>
+    1e55:	48 89 c1             	mov    %rax,%rcx
+    1e58:	31 c0                	xor    %eax,%eax
+    1e5a:	e8 51 01 00 00       	call   1fb0 <logger_write>
+    1e5f:	e9 0a f8 ff ff       	jmp    166e <main+0x18e>
+    1e64:	e8 b7 f4 ff ff       	call   1320 <__stack_chk_fail@plt>
+    1e69:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001e70 <_start>:
+    1e70:	f3 0f 1e fa          	endbr64
+    1e74:	31 ed                	xor    %ebp,%ebp
+    1e76:	49 89 d1             	mov    %rdx,%r9
+    1e79:	5e                   	pop    %rsi
+    1e7a:	48 89 e2             	mov    %rsp,%rdx
+    1e7d:	48 83 e4 f0          	and    $0xfffffffffffffff0,%rsp
+    1e81:	50                   	push   %rax
+    1e82:	54                   	push   %rsp
+    1e83:	45 31 c0             	xor    %r8d,%r8d
+    1e86:	31 c9                	xor    %ecx,%ecx
+    1e88:	48 8d 3d 51 f6 ff ff 	lea    -0x9af(%rip),%rdi        # 14e0 <main>
+    1e8f:	ff 15 43 31 00 00    	call   *0x3143(%rip)        # 4fd8 <__libc_start_main@GLIBC_2.34>
+    1e95:	f4                   	hlt
+    1e96:	66 2e 0f 1f 84 00 00 	cs nopw 0x0(%rax,%rax,1)
+    1e9d:	00 00 00 
+
+0000000000001ea0 <deregister_tm_clones>:
+    1ea0:	48 8d 3d 81 31 00 00 	lea    0x3181(%rip),%rdi        # 5028 <__TMC_END__>
+    1ea7:	48 8d 05 7a 31 00 00 	lea    0x317a(%rip),%rax        # 5028 <__TMC_END__>
+    1eae:	48 39 f8             	cmp    %rdi,%rax
+    1eb1:	74 15                	je     1ec8 <deregister_tm_clones+0x28>
+    1eb3:	48 8b 05 26 31 00 00 	mov    0x3126(%rip),%rax        # 4fe0 <_ITM_deregisterTMCloneTable@Base>
+    1eba:	48 85 c0             	test   %rax,%rax
+    1ebd:	74 09                	je     1ec8 <deregister_tm_clones+0x28>
+    1ebf:	ff e0                	jmp    *%rax
+    1ec1:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+    1ec8:	c3                   	ret
+    1ec9:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001ed0 <register_tm_clones>:
+    1ed0:	48 8d 3d 51 31 00 00 	lea    0x3151(%rip),%rdi        # 5028 <__TMC_END__>
+    1ed7:	48 8d 35 4a 31 00 00 	lea    0x314a(%rip),%rsi        # 5028 <__TMC_END__>
+    1ede:	48 29 fe             	sub    %rdi,%rsi
+    1ee1:	48 89 f0             	mov    %rsi,%rax
+    1ee4:	48 c1 ee 3f          	shr    $0x3f,%rsi
+    1ee8:	48 c1 f8 03          	sar    $0x3,%rax
+    1eec:	48 01 c6             	add    %rax,%rsi
+    1eef:	48 d1 fe             	sar    $1,%rsi
+    1ef2:	74 14                	je     1f08 <register_tm_clones+0x38>
+    1ef4:	48 8b 05 f5 30 00 00 	mov    0x30f5(%rip),%rax        # 4ff0 <_ITM_registerTMCloneTable@Base>
+    1efb:	48 85 c0             	test   %rax,%rax
+    1efe:	74 08                	je     1f08 <register_tm_clones+0x38>
+    1f00:	ff e0                	jmp    *%rax
+    1f02:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+    1f08:	c3                   	ret
+    1f09:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001f10 <__do_global_dtors_aux>:
+    1f10:	f3 0f 1e fa          	endbr64
+    1f14:	80 3d 4d 31 00 00 00 	cmpb   $0x0,0x314d(%rip)        # 5068 <completed.0>
+    1f1b:	75 2b                	jne    1f48 <__do_global_dtors_aux+0x38>
+    1f1d:	55                   	push   %rbp
+    1f1e:	48 83 3d d2 30 00 00 	cmpq   $0x0,0x30d2(%rip)        # 4ff8 <__cxa_finalize@GLIBC_2.2.5>
+    1f25:	00 
+    1f26:	48 89 e5             	mov    %rsp,%rbp
+    1f29:	74 0c                	je     1f37 <__do_global_dtors_aux+0x27>
+    1f2b:	48 8b 3d d6 30 00 00 	mov    0x30d6(%rip),%rdi        # 5008 <__dso_handle>
+    1f32:	e8 49 f3 ff ff       	call   1280 <__cxa_finalize@plt>
+    1f37:	e8 64 ff ff ff       	call   1ea0 <deregister_tm_clones>
+    1f3c:	c6 05 25 31 00 00 01 	movb   $0x1,0x3125(%rip)        # 5068 <completed.0>
+    1f43:	5d                   	pop    %rbp
+    1f44:	c3                   	ret
+    1f45:	0f 1f 00             	nopl   (%rax)
+    1f48:	c3                   	ret
+    1f49:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001f50 <frame_dummy>:
+    1f50:	f3 0f 1e fa          	endbr64
+    1f54:	e9 77 ff ff ff       	jmp    1ed0 <register_tm_clones>
+    1f59:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001f60 <uart_state_name>:
+    1f60:	83 ff 04             	cmp    $0x4,%edi
+    1f63:	77 3b                	ja     1fa0 <uart_state_name+0x40>
+    1f65:	48 8d 15 38 13 00 00 	lea    0x1338(%rip),%rdx        # 32a4 <_IO_stdin_used+0x2a4>
+    1f6c:	89 ff                	mov    %edi,%edi
+    1f6e:	48 63 04 ba          	movslq (%rdx,%rdi,4),%rax
+    1f72:	48 01 d0             	add    %rdx,%rax
+    1f75:	3e ff e0             	notrack jmp *%rax
+    1f78:	48 8d 05 91 10 00 00 	lea    0x1091(%rip),%rax        # 3010 <_IO_stdin_used+0x10>
+    1f7f:	c3                   	ret
+    1f80:	48 8d 05 7d 10 00 00 	lea    0x107d(%rip),%rax        # 3004 <_IO_stdin_used+0x4>
+    1f87:	c3                   	ret
+    1f88:	48 8d 05 9b 10 00 00 	lea    0x109b(%rip),%rax        # 302a <_IO_stdin_used+0x2a>
+    1f8f:	c3                   	ret
+    1f90:	48 8d 05 83 10 00 00 	lea    0x1083(%rip),%rax        # 301a <_IO_stdin_used+0x1a>
+    1f97:	c3                   	ret
+    1f98:	48 8d 05 83 10 00 00 	lea    0x1083(%rip),%rax        # 3022 <_IO_stdin_used+0x22>
+    1f9f:	c3                   	ret
+    1fa0:	48 8d 05 8e 10 00 00 	lea    0x108e(%rip),%rax        # 3035 <_IO_stdin_used+0x35>
+    1fa7:	c3                   	ret
+    1fa8:	0f 1f 84 00 00 00 00 	nopl   0x0(%rax,%rax,1)
+    1faf:	00 
+
+0000000000001fb0 <logger_write>:
+    1fb0:	41 55                	push   %r13
+    1fb2:	41 54                	push   %r12
+    1fb4:	55                   	push   %rbp
+    1fb5:	48 89 f5             	mov    %rsi,%rbp
+    1fb8:	53                   	push   %rbx
+    1fb9:	48 89 fb             	mov    %rdi,%rbx
+    1fbc:	48 81 ec 78 0d 00 00 	sub    $0xd78,%rsp
+    1fc3:	48 89 94 24 d0 0c 00 	mov    %rdx,0xcd0(%rsp)
+    1fca:	00 
+    1fcb:	48 89 8c 24 d8 0c 00 	mov    %rcx,0xcd8(%rsp)
+    1fd2:	00 
+    1fd3:	4c 89 84 24 e0 0c 00 	mov    %r8,0xce0(%rsp)
+    1fda:	00 
+    1fdb:	4c 89 8c 24 e8 0c 00 	mov    %r9,0xce8(%rsp)
+    1fe2:	00 
+    1fe3:	84 c0                	test   %al,%al
+    1fe5:	74 40                	je     2027 <logger_write+0x77>
+    1fe7:	0f 29 84 24 f0 0c 00 	movaps %xmm0,0xcf0(%rsp)
+    1fee:	00 
+    1fef:	0f 29 8c 24 00 0d 00 	movaps %xmm1,0xd00(%rsp)
+    1ff6:	00 
+    1ff7:	0f 29 94 24 10 0d 00 	movaps %xmm2,0xd10(%rsp)
+    1ffe:	00 
+    1fff:	0f 29 9c 24 20 0d 00 	movaps %xmm3,0xd20(%rsp)
+    2006:	00 
+    2007:	0f 29 a4 24 30 0d 00 	movaps %xmm4,0xd30(%rsp)
+    200e:	00 
+    200f:	0f 29 ac 24 40 0d 00 	movaps %xmm5,0xd40(%rsp)
+    2016:	00 
+    2017:	0f 29 b4 24 50 0d 00 	movaps %xmm6,0xd50(%rsp)
+    201e:	00 
+    201f:	0f 29 bc 24 60 0d 00 	movaps %xmm7,0xd60(%rsp)
+    2026:	00 
+    2027:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    202e:	00 00 
+    2030:	48 89 84 24 b8 0c 00 	mov    %rax,0xcb8(%rsp)
+    2037:	00 
+    2038:	31 c0                	xor    %eax,%eax
+    203a:	31 ff                	xor    %edi,%edi
+    203c:	4c 8d 64 24 10       	lea    0x10(%rsp),%r12
+    2041:	e8 8a f3 ff ff       	call   13d0 <time@plt>
+    2046:	48 8d 7c 24 08       	lea    0x8(%rsp),%rdi
+    204b:	4c 89 e6             	mov    %r12,%rsi
+    204e:	48 89 44 24 08       	mov    %rax,0x8(%rsp)
+    2053:	e8 68 f2 ff ff       	call   12c0 <localtime_r@plt>
+    2058:	48 85 c0             	test   %rax,%rax
+    205b:	0f 84 9f 01 00 00    	je     2200 <logger_write+0x250>
+    2061:	4c 8d 6c 24 60       	lea    0x60(%rsp),%r13
+    2066:	4c 89 e1             	mov    %r12,%rcx
+    2069:	be 10 00 00 00       	mov    $0x10,%esi
+    206e:	48 8d 15 c8 0f 00 00 	lea    0xfc8(%rip),%rdx        # 303d <_IO_stdin_used+0x3d>
+    2075:	4c 89 ef             	mov    %r13,%rdi
+    2078:	e8 e3 f3 ff ff       	call   1460 <strftime@plt>
+    207d:	48 8d 84 24 a0 0d 00 	lea    0xda0(%rsp),%rax
+    2084:	00 
+    2085:	4c 8d 64 24 70       	lea    0x70(%rsp),%r12
+    208a:	49 89 e8             	mov    %rbp,%r8
+    208d:	b9 00 04 00 00       	mov    $0x400,%ecx
+    2092:	48 89 44 24 50       	mov    %rax,0x50(%rsp)
+    2097:	4c 8d 4c 24 48       	lea    0x48(%rsp),%r9
+    209c:	ba 02 00 00 00       	mov    $0x2,%edx
+    20a1:	4c 89 e7             	mov    %r12,%rdi
+    20a4:	48 8d 84 24 c0 0c 00 	lea    0xcc0(%rsp),%rax
+    20ab:	00 
+    20ac:	be 00 04 00 00       	mov    $0x400,%esi
+    20b1:	c7 44 24 48 10 00 00 	movl   $0x10,0x48(%rsp)
+    20b8:	00 
+    20b9:	48 8d ac 24 70 08 00 	lea    0x870(%rsp),%rbp
+    20c0:	00 
+    20c1:	c7 44 24 4c 30 00 00 	movl   $0x30,0x4c(%rsp)
+    20c8:	00 
+    20c9:	48 89 44 24 58       	mov    %rax,0x58(%rsp)
+    20ce:	e8 4d f3 ff ff       	call   1420 <__vsnprintf_chk@plt>
+    20d3:	41 54                	push   %r12
+    20d5:	4c 8d 05 6c 0f 00 00 	lea    0xf6c(%rip),%r8        # 3048 <_IO_stdin_used+0x48>
+    20dc:	31 c0                	xor    %eax,%eax
+    20de:	53                   	push   %rbx
+    20df:	be 40 04 00 00       	mov    $0x440,%esi
+    20e4:	4d 89 e9             	mov    %r13,%r9
+    20e7:	b9 40 04 00 00       	mov    $0x440,%ecx
+    20ec:	ba 02 00 00 00       	mov    $0x2,%edx
+    20f1:	48 89 ef             	mov    %rbp,%rdi
+    20f4:	48 8d 1d 65 35 00 00 	lea    0x3565(%rip),%rbx        # 5660 <log_mutex>
+    20fb:	e8 90 f1 ff ff       	call   1290 <__snprintf_chk@plt>
+    2100:	48 89 df             	mov    %rbx,%rdi
+    2103:	e8 b8 f3 ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    2108:	48 8b 3d 79 35 00 00 	mov    0x3579(%rip),%rdi        # 5688 <log_file>
+    210f:	5e                   	pop    %rsi
+    2110:	41 58                	pop    %r8
+    2112:	48 85 ff             	test   %rdi,%rdi
+    2115:	0f 84 95 00 00 00    	je     21b0 <logger_write+0x200>
+    211b:	31 f6                	xor    %esi,%esi
+    211d:	ba 02 00 00 00       	mov    $0x2,%edx
+    2122:	e8 e9 f2 ff ff       	call   1410 <fseek@plt>
+    2127:	85 c0                	test   %eax,%eax
+    2129:	0f 84 f9 00 00 00    	je     2228 <logger_write+0x278>
+    212f:	48 8b 35 52 35 00 00 	mov    0x3552(%rip),%rsi        # 5688 <log_file>
+    2136:	48 85 f6             	test   %rsi,%rsi
+    2139:	74 75                	je     21b0 <logger_write+0x200>
+    213b:	48 89 ef             	mov    %rbp,%rdi
+    213e:	e8 3d f2 ff ff       	call   1380 <fputs@plt>
+    2143:	83 f8 ff             	cmp    $0xffffffff,%eax
+    2146:	74 10                	je     2158 <logger_write+0x1a8>
+    2148:	48 8b 3d 39 35 00 00 	mov    0x3539(%rip),%rdi        # 5688 <log_file>
+    214f:	e8 9c f2 ff ff       	call   13f0 <fflush@plt>
+    2154:	85 c0                	test   %eax,%eax
+    2156:	74 44                	je     219c <logger_write+0x1ec>
+    2158:	e8 43 f1 ff ff       	call   12a0 <__errno_location@plt>
+    215d:	48 8b 3d 24 35 00 00 	mov    0x3524(%rip),%rdi        # 5688 <log_file>
+    2164:	44 8b 20             	mov    (%rax),%r12d
+    2167:	e8 94 f1 ff ff       	call   1300 <fclose@plt>
+    216c:	48 c7 05 11 35 00 00 	movq   $0x0,0x3511(%rip)        # 5688 <log_file>
+    2173:	00 00 00 00 
+    2177:	44 89 e7             	mov    %r12d,%edi
+    217a:	e8 31 f3 ff ff       	call   14b0 <strerror@plt>
+    217f:	48 8b 3d ba 2e 00 00 	mov    0x2eba(%rip),%rdi        # 5040 <stdout@GLIBC_2.2.5>
+    2186:	be 02 00 00 00       	mov    $0x2,%esi
+    218b:	48 8d 15 d4 0e 00 00 	lea    0xed4(%rip),%rdx        # 3066 <_IO_stdin_used+0x66>
+    2192:	48 89 c1             	mov    %rax,%rcx
+    2195:	31 c0                	xor    %eax,%eax
+    2197:	e8 f4 f2 ff ff       	call   1490 <__fprintf_chk@plt>
+    219c:	80 3d 5d 30 00 00 00 	cmpb   $0x0,0x305d(%rip)        # 5200 <verbose_logging_enabled>
+    21a3:	75 0b                	jne    21b0 <logger_write+0x200>
+    21a5:	48 83 3d db 34 00 00 	cmpq   $0x0,0x34db(%rip)        # 5688 <log_file>
+    21ac:	00 
+    21ad:	75 1c                	jne    21cb <logger_write+0x21b>
+    21af:	90                   	nop
+    21b0:	48 8b 35 89 2e 00 00 	mov    0x2e89(%rip),%rsi        # 5040 <stdout@GLIBC_2.2.5>
+    21b7:	48 89 ef             	mov    %rbp,%rdi
+    21ba:	e8 c1 f1 ff ff       	call   1380 <fputs@plt>
+    21bf:	48 8b 3d 7a 2e 00 00 	mov    0x2e7a(%rip),%rdi        # 5040 <stdout@GLIBC_2.2.5>
+    21c6:	e8 25 f2 ff ff       	call   13f0 <fflush@plt>
+    21cb:	48 89 df             	mov    %rbx,%rdi
+    21ce:	e8 0d f2 ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    21d3:	48 8b 84 24 b8 0c 00 	mov    0xcb8(%rsp),%rax
+    21da:	00 
+    21db:	64 48 2b 04 25 28 00 	sub    %fs:0x28,%rax
+    21e2:	00 00 
+    21e4:	0f 85 b6 01 00 00    	jne    23a0 <logger_write+0x3f0>
+    21ea:	48 81 c4 78 0d 00 00 	add    $0xd78,%rsp
+    21f1:	5b                   	pop    %rbx
+    21f2:	5d                   	pop    %rbp
+    21f3:	41 5c                	pop    %r12
+    21f5:	41 5d                	pop    %r13
+    21f7:	c3                   	ret
+    21f8:	0f 1f 84 00 00 00 00 	nopl   0x0(%rax,%rax,1)
+    21ff:	00 
+    2200:	48 b8 5b 30 30 3a 30 	movabs $0x303a30303a30305b,%rax
+    2207:	30 3a 30 
+    220a:	4c 8d 6c 24 60       	lea    0x60(%rsp),%r13
+    220f:	48 89 44 24 60       	mov    %rax,0x60(%rsp)
+    2214:	c7 44 24 67 30 30 5d 	movl   $0x5d3030,0x67(%rsp)
+    221b:	00 
+    221c:	e9 5c fe ff ff       	jmp    207d <logger_write+0xcd>
+    2221:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+    2228:	48 8b 3d 59 34 00 00 	mov    0x3459(%rip),%rdi        # 5688 <log_file>
+    222f:	e8 8c f1 ff ff       	call   13c0 <ftell@plt>
+    2234:	49 89 c4             	mov    %rax,%r12
+    2237:	48 85 c0             	test   %rax,%rax
+    223a:	0f 88 ef fe ff ff    	js     212f <logger_write+0x17f>
+    2240:	48 89 ef             	mov    %rbp,%rdi
+    2243:	e8 c8 f0 ff ff       	call   1310 <strlen@plt>
+    2248:	49 01 c4             	add    %rax,%r12
+    224b:	49 81 fc 00 00 10 00 	cmp    $0x100000,%r12
+    2252:	0f 86 d7 fe ff ff    	jbe    212f <logger_write+0x17f>
+    2258:	4c 8d 2d 01 30 00 00 	lea    0x3001(%rip),%r13        # 5260 <base_log_path>
+    225f:	be 2f 00 00 00       	mov    $0x2f,%esi
+    2264:	4c 89 ef             	mov    %r13,%rdi
+    2267:	e8 f4 f0 ff ff       	call   1360 <strrchr@plt>
+    226c:	be 2e 00 00 00       	mov    $0x2e,%esi
+    2271:	4c 89 ef             	mov    %r13,%rdi
+    2274:	49 89 c4             	mov    %rax,%r12
+    2277:	e8 e4 f0 ff ff       	call   1360 <strrchr@plt>
+    227c:	48 85 c0             	test   %rax,%rax
+    227f:	0f 84 ac 00 00 00    	je     2331 <logger_write+0x381>
+    2285:	4d 85 e4             	test   %r12,%r12
+    2288:	0f 84 9a 00 00 00    	je     2328 <logger_write+0x378>
+    228e:	4c 39 e0             	cmp    %r12,%rax
+    2291:	0f 82 9a 00 00 00    	jb     2331 <logger_write+0x381>
+    2297:	8b 15 7f 2d 00 00    	mov    0x2d7f(%rip),%edx        # 501c <log_rotation_index>
+    229d:	41 89 c1             	mov    %eax,%r9d
+    22a0:	4c 8d a4 24 70 04 00 	lea    0x470(%rsp),%r12
+    22a7:	00 
+    22a8:	48 83 ec 08          	sub    $0x8,%rsp
+    22ac:	50                   	push   %rax
+    22ad:	45 29 e9             	sub    %r13d,%r9d
+    22b0:	4c 8d 05 9d 0d 00 00 	lea    0xd9d(%rip),%r8        # 3054 <_IO_stdin_used+0x54>
+    22b7:	b9 00 04 00 00       	mov    $0x400,%ecx
+    22bc:	52                   	push   %rdx
+    22bd:	be 00 04 00 00       	mov    $0x400,%esi
+    22c2:	ba 02 00 00 00       	mov    $0x2,%edx
+    22c7:	4c 89 e7             	mov    %r12,%rdi
+    22ca:	41 55                	push   %r13
+    22cc:	31 c0                	xor    %eax,%eax
+    22ce:	e8 bd ef ff ff       	call   1290 <__snprintf_chk@plt>
+    22d3:	48 83 c4 20          	add    $0x20,%rsp
+    22d7:	3d ff 03 00 00       	cmp    $0x3ff,%eax
+    22dc:	0f 87 90 00 00 00    	ja     2372 <logger_write+0x3c2>
+    22e2:	48 8b 3d 9f 33 00 00 	mov    0x339f(%rip),%rdi        # 5688 <log_file>
+    22e9:	48 85 ff             	test   %rdi,%rdi
+    22ec:	74 10                	je     22fe <logger_write+0x34e>
+    22ee:	e8 0d f0 ff ff       	call   1300 <fclose@plt>
+    22f3:	48 c7 05 8a 33 00 00 	movq   $0x0,0x338a(%rip)        # 5688 <log_file>
+    22fa:	00 00 00 00 
+    22fe:	48 8d 35 5f 0d 00 00 	lea    0xd5f(%rip),%rsi        # 3064 <_IO_stdin_used+0x64>
+    2305:	4c 89 e7             	mov    %r12,%rdi
+    2308:	e8 63 f1 ff ff       	call   1470 <fopen@plt>
+    230d:	48 89 05 74 33 00 00 	mov    %rax,0x3374(%rip)        # 5688 <log_file>
+    2314:	48 89 c6             	mov    %rax,%rsi
+    2317:	48 85 c0             	test   %rax,%rax
+    231a:	74 56                	je     2372 <logger_write+0x3c2>
+    231c:	83 05 f9 2c 00 00 01 	addl   $0x1,0x2cf9(%rip)        # 501c <log_rotation_index>
+    2323:	e9 13 fe ff ff       	jmp    213b <logger_write+0x18b>
+    2328:	48 85 c0             	test   %rax,%rax
+    232b:	0f 85 66 ff ff ff    	jne    2297 <logger_write+0x2e7>
+    2331:	8b 05 e5 2c 00 00    	mov    0x2ce5(%rip),%eax        # 501c <log_rotation_index>
+    2337:	b9 00 04 00 00       	mov    $0x400,%ecx
+    233c:	4c 8d a4 24 70 04 00 	lea    0x470(%rsp),%r12
+    2343:	00 
+    2344:	48 83 ec 08          	sub    $0x8,%rsp
+    2348:	ba 02 00 00 00       	mov    $0x2,%edx
+    234d:	4c 8d 0d 0c 2f 00 00 	lea    0x2f0c(%rip),%r9        # 5260 <base_log_path>
+    2354:	be 00 04 00 00       	mov    $0x400,%esi
+    2359:	4c 89 e7             	mov    %r12,%rdi
+    235c:	50                   	push   %rax
+    235d:	4c 8d 05 fa 0c 00 00 	lea    0xcfa(%rip),%r8        # 305e <_IO_stdin_used+0x5e>
+    2364:	31 c0                	xor    %eax,%eax
+    2366:	e8 25 ef ff ff       	call   1290 <__snprintf_chk@plt>
+    236b:	5a                   	pop    %rdx
+    236c:	59                   	pop    %rcx
+    236d:	e9 65 ff ff ff       	jmp    22d7 <logger_write+0x327>
+    2372:	e8 29 ef ff ff       	call   12a0 <__errno_location@plt>
+    2377:	8b 38                	mov    (%rax),%edi
+    2379:	e8 32 f1 ff ff       	call   14b0 <strerror@plt>
+    237e:	48 8b 3d bb 2c 00 00 	mov    0x2cbb(%rip),%rdi        # 5040 <stdout@GLIBC_2.2.5>
+    2385:	be 02 00 00 00       	mov    $0x2,%esi
+    238a:	48 8d 15 3f 0f 00 00 	lea    0xf3f(%rip),%rdx        # 32d0 <_IO_stdin_used+0x2d0>
+    2391:	48 89 c1             	mov    %rax,%rcx
+    2394:	31 c0                	xor    %eax,%eax
+    2396:	e8 f5 f0 ff ff       	call   1490 <__fprintf_chk@plt>
+    239b:	e9 8f fd ff ff       	jmp    212f <logger_write+0x17f>
+    23a0:	e8 7b ef ff ff       	call   1320 <__stack_chk_fail@plt>
+    23a5:	66 66 2e 0f 1f 84 00 	data16 cs nopw 0x0(%rax,%rax,1)
+    23ac:	00 00 00 00 
+
+00000000000023b0 <queue_push.isra.0>:
+    23b0:	41 54                	push   %r12
+    23b2:	41 89 f4             	mov    %esi,%r12d
+    23b5:	55                   	push   %rbp
+    23b6:	89 fd                	mov    %edi,%ebp
+    23b8:	53                   	push   %rbx
+    23b9:	48 8d 1d 60 2d 00 00 	lea    0x2d60(%rip),%rbx        # 5120 <queue_mutex>
+    23c0:	48 89 df             	mov    %rbx,%rdi
+    23c3:	e8 f8 f0 ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    23c8:	80 3d 49 2c 00 00 00 	cmpb   $0x0,0x2c49(%rip)        # 5018 <running>
+    23cf:	74 44                	je     2415 <queue_push.isra.0+0x65>
+    23d1:	8b 15 75 2d 00 00    	mov    0x2d75(%rip),%edx        # 514c <count>
+    23d7:	83 fa 10             	cmp    $0x10,%edx
+    23da:	74 45                	je     2421 <queue_push.isra.0+0x71>
+    23dc:	8b 35 72 2d 00 00    	mov    0x2d72(%rip),%esi        # 5154 <front>
+    23e2:	48 8d 0d 77 2d 00 00 	lea    0x2d77(%rip),%rcx        # 5160 <event_queue>
+    23e9:	83 c2 01             	add    $0x1,%edx
+    23ec:	48 8d 3d ed 2c 00 00 	lea    0x2ced(%rip),%rdi        # 50e0 <queue_not_empty>
+    23f3:	89 15 53 2d 00 00    	mov    %edx,0x2d53(%rip)        # 514c <count>
+    23f9:	48 89 f0             	mov    %rsi,%rax
+    23fc:	89 2c f1             	mov    %ebp,(%rcx,%rsi,8)
+    23ff:	83 c0 01             	add    $0x1,%eax
+    2402:	44 89 64 f1 04       	mov    %r12d,0x4(%rcx,%rsi,8)
+    2407:	83 e0 0f             	and    $0xf,%eax
+    240a:	89 05 44 2d 00 00    	mov    %eax,0x2d44(%rip)        # 5154 <front>
+    2410:	e8 8b ef ff ff       	call   13a0 <pthread_cond_signal@plt>
+    2415:	48 89 df             	mov    %rbx,%rdi
+    2418:	5b                   	pop    %rbx
+    2419:	5d                   	pop    %rbp
+    241a:	41 5c                	pop    %r12
+    241c:	e9 bf ef ff ff       	jmp    13e0 <pthread_mutex_unlock@plt>
+    2421:	83 05 20 2d 00 00 01 	addl   $0x1,0x2d20(%rip)        # 5148 <dropped_events_count>
+    2428:	48 89 df             	mov    %rbx,%rdi
+    242b:	e8 b0 ef ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    2430:	5b                   	pop    %rbx
+    2431:	89 ea                	mov    %ebp,%edx
+    2433:	48 8d 35 be 0e 00 00 	lea    0xebe(%rip),%rsi        # 32f8 <_IO_stdin_used+0x2f8>
+    243a:	5d                   	pop    %rbp
+    243b:	48 8d 3d 42 0c 00 00 	lea    0xc42(%rip),%rdi        # 3084 <_IO_stdin_used+0x84>
+    2442:	31 c0                	xor    %eax,%eax
+    2444:	41 5c                	pop    %r12
+    2446:	e9 65 fb ff ff       	jmp    1fb0 <logger_write>
+    244b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000002450 <uart_reset>:
+    2450:	55                   	push   %rbp
+    2451:	48 8d 2d c8 2d 00 00 	lea    0x2dc8(%rip),%rbp        # 5220 <state_mutex>
+    2458:	53                   	push   %rbx
+    2459:	48 8d 1d 40 2c 00 00 	lea    0x2c40(%rip),%rbx        # 50a0 <uart_operation_mutex>
+    2460:	48 89 df             	mov    %rbx,%rdi
+    2463:	48 83 ec 08          	sub    $0x8,%rsp
+    2467:	e8 54 f0 ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    246c:	48 89 ef             	mov    %rbp,%rdi
+    246f:	e8 4c f0 ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    2474:	83 3d 05 2c 00 00 04 	cmpl   $0x4,0x2c05(%rip)        # 5080 <uart_state>
+    247b:	74 33                	je     24b0 <uart_reset+0x60>
+    247d:	48 89 ef             	mov    %rbp,%rdi
+    2480:	e8 5b ef ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    2485:	48 89 df             	mov    %rbx,%rdi
+    2488:	e8 53 ef ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    248d:	48 83 c4 08          	add    $0x8,%rsp
+    2491:	48 8d 35 90 0e 00 00 	lea    0xe90(%rip),%rsi        # 3328 <_IO_stdin_used+0x328>
+    2498:	31 c0                	xor    %eax,%eax
+    249a:	5b                   	pop    %rbx
+    249b:	48 8d 3d e2 0b 00 00 	lea    0xbe2(%rip),%rdi        # 3084 <_IO_stdin_used+0x84>
+    24a2:	5d                   	pop    %rbp
+    24a3:	e9 08 fb ff ff       	jmp    1fb0 <logger_write>
+    24a8:	0f 1f 84 00 00 00 00 	nopl   0x0(%rax,%rax,1)
+    24af:	00 
+    24b0:	c7 05 2a 2d 00 00 00 	movl   $0x0,0x2d2a(%rip)        # 51e4 <uart_hw+0x4>
+    24b7:	00 00 00 
+    24ba:	48 89 ef             	mov    %rbp,%rdi
+    24bd:	c7 05 b9 2b 00 00 01 	movl   $0x1,0x2bb9(%rip)        # 5080 <uart_state>
+    24c4:	00 00 00 
+    24c7:	e8 14 ef ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    24cc:	48 8d 35 85 0e 00 00 	lea    0xe85(%rip),%rsi        # 3358 <_IO_stdin_used+0x358>
+    24d3:	48 8d 3d af 0b 00 00 	lea    0xbaf(%rip),%rdi        # 3089 <_IO_stdin_used+0x89>
+    24da:	31 c0                	xor    %eax,%eax
+    24dc:	e8 cf fa ff ff       	call   1fb0 <logger_write>
+    24e1:	48 89 df             	mov    %rbx,%rdi
+    24e4:	e8 f7 ee ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    24e9:	48 83 c4 08          	add    $0x8,%rsp
+    24ed:	31 f6                	xor    %esi,%esi
+    24ef:	bf 03 00 00 00       	mov    $0x3,%edi
+    24f4:	5b                   	pop    %rbx
+    24f5:	5d                   	pop    %rbp
+    24f6:	e9 b5 fe ff ff       	jmp    23b0 <queue_push.isra.0>
+    24fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000002500 <event_consumer>:
+    2500:	f3 0f 1e fa          	endbr64
+    2504:	41 57                	push   %r15
+    2506:	41 56                	push   %r14
+    2508:	41 55                	push   %r13
+    250a:	4c 8d 2d 4f 2c 00 00 	lea    0x2c4f(%rip),%r13        # 5160 <event_queue>
+    2511:	41 54                	push   %r12
+    2513:	4c 8d 25 9e 0d 00 00 	lea    0xd9e(%rip),%r12        # 32b8 <_IO_stdin_used+0x2b8>
+    251a:	55                   	push   %rbp
+    251b:	48 8d 2d be 2b 00 00 	lea    0x2bbe(%rip),%rbp        # 50e0 <queue_not_empty>
+    2522:	53                   	push   %rbx
+    2523:	48 8d 1d f6 2b 00 00 	lea    0x2bf6(%rip),%rbx        # 5120 <queue_mutex>
+    252a:	48 83 ec 08          	sub    $0x8,%rsp
+    252e:	48 89 df             	mov    %rbx,%rdi
+    2531:	e8 8a ef ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    2536:	8b 15 10 2c 00 00    	mov    0x2c10(%rip),%edx        # 514c <count>
+    253c:	85 d2                	test   %edx,%edx
+    253e:	74 1d                	je     255d <event_consumer+0x5d>
+    2540:	eb 36                	jmp    2578 <event_consumer+0x78>
+    2542:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+    2548:	48 89 de             	mov    %rbx,%rsi
+    254b:	48 89 ef             	mov    %rbp,%rdi
+    254e:	e8 9d ed ff ff       	call   12f0 <pthread_cond_wait@plt>
+    2553:	8b 05 f3 2b 00 00    	mov    0x2bf3(%rip),%eax        # 514c <count>
+    2559:	85 c0                	test   %eax,%eax
+    255b:	75 1b                	jne    2578 <event_consumer+0x78>
+    255d:	80 3d b4 2a 00 00 00 	cmpb   $0x0,0x2ab4(%rip)        # 5018 <running>
+    2564:	75 e2                	jne    2548 <event_consumer+0x48>
+    2566:	48 89 df             	mov    %rbx,%rdi
+    2569:	e8 72 ee ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    256e:	e9 02 01 00 00       	jmp    2675 <event_consumer+0x175>
+    2573:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+    2578:	48 89 df             	mov    %rbx,%rdi
+    257b:	e8 60 ee ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    2580:	48 89 df             	mov    %rbx,%rdi
+    2583:	e8 38 ef ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    2588:	8b 15 be 2b 00 00    	mov    0x2bbe(%rip),%edx        # 514c <count>
+    258e:	85 d2                	test   %edx,%edx
+    2590:	0f 84 0a 01 00 00    	je     26a0 <event_consumer+0x1a0>
+    2596:	8b 0d b4 2b 00 00    	mov    0x2bb4(%rip),%ecx        # 5150 <rear>
+    259c:	83 ea 01             	sub    $0x1,%edx
+    259f:	48 89 df             	mov    %rbx,%rdi
+    25a2:	89 15 a4 2b 00 00    	mov    %edx,0x2ba4(%rip)        # 514c <count>
+    25a8:	48 89 c8             	mov    %rcx,%rax
+    25ab:	45 8b 7c cd 00       	mov    0x0(%r13,%rcx,8),%r15d
+    25b0:	45 8b 74 cd 04       	mov    0x4(%r13,%rcx,8),%r14d
+    25b5:	83 c0 01             	add    $0x1,%eax
+    25b8:	83 e0 0f             	and    $0xf,%eax
+    25bb:	89 05 8f 2b 00 00    	mov    %eax,0x2b8f(%rip)        # 5150 <rear>
+    25c1:	e8 1a ee ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    25c6:	41 83 ff 04          	cmp    $0x4,%r15d
+    25ca:	0f 87 b6 00 00 00    	ja     2686 <event_consumer+0x186>
+    25d0:	4b 63 04 bc          	movslq (%r12,%r15,4),%rax
+    25d4:	4c 01 e0             	add    %r12,%rax
+    25d7:	3e ff e0             	notrack jmp *%rax
+    25da:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+    25e0:	48 8d 35 bb 0a 00 00 	lea    0xabb(%rip),%rsi        # 30a2 <_IO_stdin_used+0xa2>
+    25e7:	48 8d 3d 9b 0a 00 00 	lea    0xa9b(%rip),%rdi        # 3089 <_IO_stdin_used+0x89>
+    25ee:	31 c0                	xor    %eax,%eax
+    25f0:	e8 bb f9 ff ff       	call   1fb0 <logger_write>
+    25f5:	e9 34 ff ff ff       	jmp    252e <event_consumer+0x2e>
+    25fa:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+    2600:	48 8d 35 87 0a 00 00 	lea    0xa87(%rip),%rsi        # 308e <_IO_stdin_used+0x8e>
+    2607:	48 8d 3d 21 0a 00 00 	lea    0xa21(%rip),%rdi        # 302f <_IO_stdin_used+0x2f>
+    260e:	31 c0                	xor    %eax,%eax
+    2610:	e8 9b f9 ff ff       	call   1fb0 <logger_write>
+    2615:	e8 36 fe ff ff       	call   2450 <uart_reset>
+    261a:	e9 0f ff ff ff       	jmp    252e <event_consumer+0x2e>
+    261f:	90                   	nop
+    2620:	44 89 f2             	mov    %r14d,%edx
+    2623:	48 8d 35 86 0d 00 00 	lea    0xd86(%rip),%rsi        # 33b0 <_IO_stdin_used+0x3b0>
+    262a:	48 8d 3d 58 0a 00 00 	lea    0xa58(%rip),%rdi        # 3089 <_IO_stdin_used+0x89>
+    2631:	31 c0                	xor    %eax,%eax
+    2633:	e8 78 f9 ff ff       	call   1fb0 <logger_write>
+    2638:	e9 f1 fe ff ff       	jmp    252e <event_consumer+0x2e>
+    263d:	0f 1f 00             	nopl   (%rax)
+    2640:	44 89 f2             	mov    %r14d,%edx
+    2643:	48 8d 35 3e 0d 00 00 	lea    0xd3e(%rip),%rsi        # 3388 <_IO_stdin_used+0x388>
+    264a:	48 8d 3d 38 0a 00 00 	lea    0xa38(%rip),%rdi        # 3089 <_IO_stdin_used+0x89>
+    2651:	31 c0                	xor    %eax,%eax
+    2653:	e8 58 f9 ff ff       	call   1fb0 <logger_write>
+    2658:	e9 d1 fe ff ff       	jmp    252e <event_consumer+0x2e>
+    265d:	0f 1f 00             	nopl   (%rax)
+    2660:	48 8d 35 4d 0a 00 00 	lea    0xa4d(%rip),%rsi        # 30b4 <_IO_stdin_used+0xb4>
+    2667:	48 8d 3d 1b 0a 00 00 	lea    0xa1b(%rip),%rdi        # 3089 <_IO_stdin_used+0x89>
+    266e:	31 c0                	xor    %eax,%eax
+    2670:	e8 3b f9 ff ff       	call   1fb0 <logger_write>
+    2675:	48 83 c4 08          	add    $0x8,%rsp
+    2679:	31 c0                	xor    %eax,%eax
+    267b:	5b                   	pop    %rbx
+    267c:	5d                   	pop    %rbp
+    267d:	41 5c                	pop    %r12
+    267f:	41 5d                	pop    %r13
+    2681:	41 5e                	pop    %r14
+    2683:	41 5f                	pop    %r15
+    2685:	c3                   	ret
+    2686:	48 8d 35 35 0a 00 00 	lea    0xa35(%rip),%rsi        # 30c2 <_IO_stdin_used+0xc2>
+    268d:	48 8d 3d f0 09 00 00 	lea    0x9f0(%rip),%rdi        # 3084 <_IO_stdin_used+0x84>
+    2694:	31 c0                	xor    %eax,%eax
+    2696:	e8 15 f9 ff ff       	call   1fb0 <logger_write>
+    269b:	e9 8e fe ff ff       	jmp    252e <event_consumer+0x2e>
+    26a0:	48 89 df             	mov    %rbx,%rdi
+    26a3:	e8 38 ed ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    26a8:	e9 81 fe ff ff       	jmp    252e <event_consumer+0x2e>
+    26ad:	0f 1f 00             	nopl   (%rax)
+
+00000000000026b0 <uart_try_transition>:
+    26b0:	41 56                	push   %r14
+    26b2:	4c 8d 35 67 2b 00 00 	lea    0x2b67(%rip),%r14        # 5220 <state_mutex>
+    26b9:	41 55                	push   %r13
+    26bb:	41 54                	push   %r12
+    26bd:	49 89 d4             	mov    %rdx,%r12
+    26c0:	55                   	push   %rbp
+    26c1:	89 fd                	mov    %edi,%ebp
+    26c3:	4c 89 f7             	mov    %r14,%rdi
+    26c6:	53                   	push   %rbx
+    26c7:	89 f3                	mov    %esi,%ebx
+    26c9:	e8 f2 ed ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    26ce:	44 8b 2d ab 29 00 00 	mov    0x29ab(%rip),%r13d        # 5080 <uart_state>
+    26d5:	41 39 ed             	cmp    %ebp,%r13d
+    26d8:	75 46                	jne    2720 <uart_try_transition+0x70>
+    26da:	4c 89 f7             	mov    %r14,%rdi
+    26dd:	89 1d 9d 29 00 00    	mov    %ebx,0x299d(%rip)        # 5080 <uart_state>
+    26e3:	e8 f8 ec ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    26e8:	89 df                	mov    %ebx,%edi
+    26ea:	4d 89 e0             	mov    %r12,%r8
+    26ed:	48 8d 35 e5 09 00 00 	lea    0x9e5(%rip),%rsi        # 30d9 <_IO_stdin_used+0xd9>
+    26f4:	e8 67 f8 ff ff       	call   1f60 <uart_state_name>
+    26f9:	44 89 ef             	mov    %r13d,%edi
+    26fc:	48 89 c1             	mov    %rax,%rcx
+    26ff:	e8 5c f8 ff ff       	call   1f60 <uart_state_name>
+    2704:	48 8d 3d 7e 09 00 00 	lea    0x97e(%rip),%rdi        # 3089 <_IO_stdin_used+0x89>
+    270b:	48 89 c2             	mov    %rax,%rdx
+    270e:	31 c0                	xor    %eax,%eax
+    2710:	e8 9b f8 ff ff       	call   1fb0 <logger_write>
+    2715:	31 c0                	xor    %eax,%eax
+    2717:	5b                   	pop    %rbx
+    2718:	5d                   	pop    %rbp
+    2719:	41 5c                	pop    %r12
+    271b:	41 5d                	pop    %r13
+    271d:	41 5e                	pop    %r14
+    271f:	c3                   	ret
+    2720:	c7 05 56 29 00 00 04 	movl   $0x4,0x2956(%rip)        # 5080 <uart_state>
+    2727:	00 00 00 
+    272a:	4c 89 f7             	mov    %r14,%rdi
+    272d:	e8 ae ec ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    2732:	44 89 ef             	mov    %r13d,%edi
+    2735:	48 8d 35 9c 0c 00 00 	lea    0xc9c(%rip),%rsi        # 33d8 <_IO_stdin_used+0x3d8>
+    273c:	e8 1f f8 ff ff       	call   1f60 <uart_state_name>
+    2741:	89 ef                	mov    %ebp,%edi
+    2743:	48 89 c3             	mov    %rax,%rbx
+    2746:	e8 15 f8 ff ff       	call   1f60 <uart_state_name>
+    274b:	48 89 d9             	mov    %rbx,%rcx
+    274e:	48 8d 3d da 08 00 00 	lea    0x8da(%rip),%rdi        # 302f <_IO_stdin_used+0x2f>
+    2755:	48 89 c2             	mov    %rax,%rdx
+    2758:	31 c0                	xor    %eax,%eax
+    275a:	e8 51 f8 ff ff       	call   1fb0 <logger_write>
+    275f:	31 c0                	xor    %eax,%eax
+    2761:	4c 89 e1             	mov    %r12,%rcx
+    2764:	48 89 da             	mov    %rbx,%rdx
+    2767:	48 8d 35 9a 0c 00 00 	lea    0xc9a(%rip),%rsi        # 3408 <_IO_stdin_used+0x408>
+    276e:	48 8d 3d 14 09 00 00 	lea    0x914(%rip),%rdi        # 3089 <_IO_stdin_used+0x89>
+    2775:	e8 36 f8 ff ff       	call   1fb0 <logger_write>
+    277a:	31 f6                	xor    %esi,%esi
+    277c:	bf 02 00 00 00       	mov    $0x2,%edi
+    2781:	e8 2a fc ff ff       	call   23b0 <queue_push.isra.0>
+    2786:	83 c8 ff             	or     $0xffffffff,%eax
+    2789:	eb 8c                	jmp    2717 <uart_try_transition+0x67>
+    278b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000002790 <isr_simulator>:
+    2790:	f3 0f 1e fa          	endbr64
+    2794:	55                   	push   %rbp
+    2795:	53                   	push   %rbx
+    2796:	48 8d 1d 83 29 00 00 	lea    0x2983(%rip),%rbx        # 5120 <queue_mutex>
+    279d:	48 83 ec 28          	sub    $0x28,%rsp
+    27a1:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    27a8:	00 00 
+    27aa:	48 89 44 24 18       	mov    %rax,0x18(%rsp)
+    27af:	31 c0                	xor    %eax,%eax
+    27b1:	eb 55                	jmp    2808 <isr_simulator+0x78>
+    27b3:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+    27b8:	66 0f 6f 05 f0 0e 00 	movdqa 0xef0(%rip),%xmm0        # 36b0 <_IO_stdin_used+0x6b0>
+    27bf:	00 
+    27c0:	31 f6                	xor    %esi,%esi
+    27c2:	48 89 e7             	mov    %rsp,%rdi
+    27c5:	0f 29 04 24          	movaps %xmm0,(%rsp)
+    27c9:	e8 82 eb ff ff       	call   1350 <nanosleep@plt>
+    27ce:	48 89 df             	mov    %rbx,%rdi
+    27d1:	e8 ea ec ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    27d6:	0f b6 2d 3b 28 00 00 	movzbl 0x283b(%rip),%ebp        # 5018 <running>
+    27dd:	48 89 df             	mov    %rbx,%rdi
+    27e0:	e8 fb eb ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    27e5:	40 84 ed             	test   %bpl,%bpl
+    27e8:	74 3a                	je     2824 <isr_simulator+0x94>
+    27ea:	e8 e1 ec ff ff       	call   14d0 <rand@plt>
+    27ef:	bf 01 00 00 00       	mov    $0x1,%edi
+    27f4:	99                   	cltd
+    27f5:	c1 ea 1d             	shr    $0x1d,%edx
+    27f8:	8d 34 10             	lea    (%rax,%rdx,1),%esi
+    27fb:	83 e6 07             	and    $0x7,%esi
+    27fe:	29 d6                	sub    %edx,%esi
+    2800:	83 c6 01             	add    $0x1,%esi
+    2803:	e8 a8 fb ff ff       	call   23b0 <queue_push.isra.0>
+    2808:	48 89 df             	mov    %rbx,%rdi
+    280b:	e8 b0 ec ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    2810:	0f b6 2d 01 28 00 00 	movzbl 0x2801(%rip),%ebp        # 5018 <running>
+    2817:	48 89 df             	mov    %rbx,%rdi
+    281a:	e8 c1 eb ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    281f:	40 84 ed             	test   %bpl,%bpl
+    2822:	75 94                	jne    27b8 <isr_simulator+0x28>
+    2824:	48 8b 44 24 18       	mov    0x18(%rsp),%rax
+    2829:	64 48 2b 04 25 28 00 	sub    %fs:0x28,%rax
+    2830:	00 00 
+    2832:	75 09                	jne    283d <isr_simulator+0xad>
+    2834:	48 83 c4 28          	add    $0x28,%rsp
+    2838:	31 c0                	xor    %eax,%eax
+    283a:	5b                   	pop    %rbx
+    283b:	5d                   	pop    %rbp
+    283c:	c3                   	ret
+    283d:	e8 de ea ff ff       	call   1320 <__stack_chk_fail@plt>
+    2842:	66 66 2e 0f 1f 84 00 	data16 cs nopw 0x0(%rax,%rax,1)
+    2849:	00 00 00 00 
+    284d:	0f 1f 00             	nopl   (%rax)
+
+0000000000002850 <watchdog_thread>:
+    2850:	f3 0f 1e fa          	endbr64
+    2854:	41 57                	push   %r15
+    2856:	4c 8d 3d 91 08 00 00 	lea    0x891(%rip),%r15        # 30ee <_IO_stdin_used+0xee>
+    285d:	41 56                	push   %r14
+    285f:	4c 8d 35 1e 08 00 00 	lea    0x81e(%rip),%r14        # 3084 <_IO_stdin_used+0x84>
+    2866:	41 55                	push   %r13
+    2868:	45 31 ed             	xor    %r13d,%r13d
+    286b:	41 54                	push   %r12
+    286d:	4c 8d 25 ac 29 00 00 	lea    0x29ac(%rip),%r12        # 5220 <state_mutex>
+    2874:	55                   	push   %rbp
+    2875:	53                   	push   %rbx
+    2876:	48 8d 1d a3 28 00 00 	lea    0x28a3(%rip),%rbx        # 5120 <queue_mutex>
+    287d:	48 83 ec 28          	sub    $0x28,%rsp
+    2881:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+    2888:	00 00 
+    288a:	48 89 44 24 18       	mov    %rax,0x18(%rsp)
+    288f:	31 c0                	xor    %eax,%eax
+    2891:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+    2898:	48 89 df             	mov    %rbx,%rdi
+    289b:	e8 20 ec ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    28a0:	0f b6 2d 71 27 00 00 	movzbl 0x2771(%rip),%ebp        # 5018 <running>
+    28a7:	48 89 df             	mov    %rbx,%rdi
+    28aa:	e8 31 eb ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    28af:	40 84 ed             	test   %bpl,%bpl
+    28b2:	0f 84 a8 00 00 00    	je     2960 <watchdog_thread+0x110>
+    28b8:	66 0f 6f 05 00 0e 00 	movdqa 0xe00(%rip),%xmm0        # 36c0 <_IO_stdin_used+0x6c0>
+    28bf:	00 
+    28c0:	31 f6                	xor    %esi,%esi
+    28c2:	48 89 e7             	mov    %rsp,%rdi
+    28c5:	0f 29 04 24          	movaps %xmm0,(%rsp)
+    28c9:	e8 82 ea ff ff       	call   1350 <nanosleep@plt>
+    28ce:	48 89 df             	mov    %rbx,%rdi
+    28d1:	e8 ea eb ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    28d6:	0f b6 2d 3b 27 00 00 	movzbl 0x273b(%rip),%ebp        # 5018 <running>
+    28dd:	48 89 df             	mov    %rbx,%rdi
+    28e0:	e8 fb ea ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    28e5:	40 84 ed             	test   %bpl,%bpl
+    28e8:	74 76                	je     2960 <watchdog_thread+0x110>
+    28ea:	4c 89 e7             	mov    %r12,%rdi
+    28ed:	e8 ce eb ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    28f2:	8b 2d 88 27 00 00    	mov    0x2788(%rip),%ebp        # 5080 <uart_state>
+    28f8:	4c 89 e7             	mov    %r12,%rdi
+    28fb:	e8 e0 ea ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    2900:	83 fd 04             	cmp    $0x4,%ebp
+    2903:	74 43                	je     2948 <watchdog_thread+0xf8>
+    2905:	45 31 ed             	xor    %r13d,%r13d
+    2908:	48 89 df             	mov    %rbx,%rdi
+    290b:	e8 b0 eb ff ff       	call   14c0 <pthread_mutex_lock@plt>
+    2910:	8b 2d 32 28 00 00    	mov    0x2832(%rip),%ebp        # 5148 <dropped_events_count>
+    2916:	48 89 df             	mov    %rbx,%rdi
+    2919:	c7 05 25 28 00 00 00 	movl   $0x0,0x2825(%rip)        # 5148 <dropped_events_count>
+    2920:	00 00 00 
+    2923:	e8 b8 ea ff ff       	call   13e0 <pthread_mutex_unlock@plt>
+    2928:	85 ed                	test   %ebp,%ebp
+    292a:	0f 84 68 ff ff ff    	je     2898 <watchdog_thread+0x48>
+    2930:	89 ea                	mov    %ebp,%edx
+    2932:	4c 89 fe             	mov    %r15,%rsi
+    2935:	4c 89 f7             	mov    %r14,%rdi
+    2938:	31 c0                	xor    %eax,%eax
+    293a:	e8 71 f6 ff ff       	call   1fb0 <logger_write>
+    293f:	e9 54 ff ff ff       	jmp    2898 <watchdog_thread+0x48>
+    2944:	0f 1f 40 00          	nopl   0x0(%rax)
+    2948:	41 83 fd 01          	cmp    $0x1,%r13d
+    294c:	74 3a                	je     2988 <watchdog_thread+0x138>
+    294e:	41 bd 01 00 00 00    	mov    $0x1,%r13d
+    2954:	eb b2                	jmp    2908 <watchdog_thread+0xb8>
+    2956:	66 2e 0f 1f 84 00 00 	cs nopw 0x0(%rax,%rax,1)
+    295d:	00 00 00 
+    2960:	48 8b 44 24 18       	mov    0x18(%rsp),%rax
+    2965:	64 48 2b 04 25 28 00 	sub    %fs:0x28,%rax
+    296c:	00 00 
+    296e:	75 37                	jne    29a7 <watchdog_thread+0x157>
+    2970:	48 83 c4 28          	add    $0x28,%rsp
+    2974:	31 c0                	xor    %eax,%eax
+    2976:	5b                   	pop    %rbx
+    2977:	5d                   	pop    %rbp
+    2978:	41 5c                	pop    %r12
+    297a:	41 5d                	pop    %r13
+    297c:	41 5e                	pop    %r14
+    297e:	41 5f                	pop    %r15
+    2980:	c3                   	ret
+    2981:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+    2988:	48 8d 35 a9 0a 00 00 	lea    0xaa9(%rip),%rsi        # 3438 <_IO_stdin_used+0x438>
+    298f:	48 8d 3d ee 06 00 00 	lea    0x6ee(%rip),%rdi        # 3084 <_IO_stdin_used+0x84>
+    2996:	31 c0                	xor    %eax,%eax
+    2998:	e8 13 f6 ff ff       	call   1fb0 <logger_write>
+    299d:	e8 ae fa ff ff       	call   2450 <uart_reset>
+    29a2:	e9 5e ff ff ff       	jmp    2905 <watchdog_thread+0xb5>
+    29a7:	e8 74 e9 ff ff       	call   1320 <__stack_chk_fail@plt>
+
+Disassembly of section .fini:
+
+00000000000029ac <_fini>:
+    29ac:	f3 0f 1e fa          	endbr64
+    29b0:	48 83 ec 08          	sub    $0x8,%rsp
+    29b4:	48 83 c4 08          	add    $0x8,%rsp
+    29b8:	c3                   	ret
